@@ -1,56 +1,12 @@
 {
- "generated_at": "2026-12-15T09:30:41+09:00",
+ "generated_at": "2026-12-15T09:51:36+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 18,
+ "count": 16,
  "deals": [
-  {
-   "id": "jirum/101089",
-   "mall": "롯데온",
-   "mall_slug": "lotteon",
-   "title": "어메이징오트 190ml 24팩 + 오트밀 900g 증정",
-   "price": 13840,
-   "list_price": null,
-   "discount_pct": null,
-   "shipping": "",
-   "free_shipping": false,
-   "posted_at": "2026-12-15T09:20:26+09:00",
-   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2829844005",
-   "target": "https://www.lotteon.com/p/product/LO2829844005",
-   "source": "jirum",
-   "verify": {
-    "ok": true,
-    "status": 302,
-    "reached": "www.lotteon.com",
-    "tracked": false,
-    "hops": 6
-   }
-  },
-  {
-   "id": "jirum/101081",
-   "mall": "롯데온",
-   "mall_slug": "lotteon",
-   "title": "스너글 캡슐 세탁세제 허거블 코튼/블루스파클 30개입 x 2개 총 60개입+드라이시트 5매입 증정",
-   "price": 19900,
-   "list_price": null,
-   "discount_pct": null,
-   "shipping": "",
-   "free_shipping": false,
-   "posted_at": "2026-12-15T08:48:29+09:00",
-   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fm%2Fproduct%2Fbundle%2FLO2581341918",
-   "target": "https://www.lotteon.com/m/product/bundle/LO2581341918",
-   "source": "jirum",
-   "verify": {
-    "ok": true,
-    "status": 302,
-    "reached": "www.lotteon.com",
-    "tracked": false,
-    "hops": 6
-   }
-  },
   {
    "id": "kkultem_note/443",
    "mall": "G마켓",
