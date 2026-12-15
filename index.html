@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>꿀템특가 노트 · 실시간 핫딜 — 5천원부터 시작하는 생활 특가</title>
-<meta name="description" content="꿀템특가 노트가 직접 고른 실시간 핫딜. G마켓·옥션·롯데온 생활용품 특가를 할인율·무료배송 기준으로 한 화면에서 확인하세요.">
+<meta name="description" content="꿀템특가 노트가 직접 고른 실시간 핫딜. G마켓·옥션·롯데온 생활용품 특가를 할인율·정가 대비 절약액·무료배송 기준으로 한 화면에서 확인하세요.">
 <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="꿀템특가 노트 · 실시간 핫딜">
-<meta property="og:description" content="G마켓·옥션·롯데온 생활 특가를 한 화면에서. 텔레그램 @kkultem_note 무료 특가 채널.">
+<meta property="og:description" content="G마켓·옥션·롯데온 생활 특가를 한 화면에서. 정가 대비 얼마 아끼는지 바로 보이고, 텔레그램 @kkultem_note로 실시간 알림.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
 <style>
   :root{
@@ -17,23 +17,30 @@
     --line:#e5e8ee; --brand:#ff3d2e; --brand-ink:#fff; --chip:#ffffff; --chip-on:#15181d;
     --chip-on-ink:#fff; --tg:#229ed9; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
     --radius:16px;
+    --save-ink:#0d7a3a; --save-bg:linear-gradient(100deg,rgba(22,163,74,.16),rgba(22,163,74,.05));
+    --save-line:rgba(22,163,74,.30);
+    --hot-ink:#c2410c; --hot-bg:rgba(255,122,46,.13); --hot-line:rgba(255,122,46,.30);
   }
   @media (prefers-color-scheme: dark){
     :root{
       --bg:#0e1116; --card:#161b22; --ink:#eef1f5; --ink-2:#b3bcc9; --ink-3:#7d8798;
       --line:#242c37; --brand:#ff5a4d; --chip:#161b22; --chip-on:#eef1f5; --chip-on-ink:#10141a;
       --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+      --save-ink:#5fd68a; --save-bg:linear-gradient(100deg,rgba(22,163,74,.22),rgba(22,163,74,.06));
+      --save-line:rgba(34,197,94,.32);
+      --hot-ink:#ffab7a; --hot-bg:rgba(255,122,46,.16); --hot-line:rgba(255,122,46,.32);
     }
   }
-  html[data-theme="light"]{--bg:#f5f6f8;--card:#fff;--ink:#15181d;--ink-2:#4b5563;--ink-3:#8b93a1;--line:#e5e8ee;--brand:#ff3d2e;--chip:#fff;--chip-on:#15181d;--chip-on-ink:#fff;--shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);}
-  html[data-theme="dark"]{--bg:#0e1116;--card:#161b22;--ink:#eef1f5;--ink-2:#b3bcc9;--ink-3:#7d8798;--line:#242c37;--brand:#ff5a4d;--chip:#161b22;--chip-on:#eef1f5;--chip-on-ink:#10141a;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);}
+  html[data-theme="light"]{--bg:#f5f6f8;--card:#fff;--ink:#15181d;--ink-2:#4b5563;--ink-3:#8b93a1;--line:#e5e8ee;--brand:#ff3d2e;--chip:#fff;--chip-on:#15181d;--chip-on-ink:#fff;--shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);--save-ink:#0d7a3a;--save-bg:linear-gradient(100deg,rgba(22,163,74,.16),rgba(22,163,74,.05));--save-line:rgba(22,163,74,.30);--hot-ink:#c2410c;--hot-bg:rgba(255,122,46,.13);--hot-line:rgba(255,122,46,.30);}
+  html[data-theme="dark"]{--bg:#0e1116;--card:#161b22;--ink:#eef1f5;--ink-2:#b3bcc9;--ink-3:#7d8798;--line:#242c37;--brand:#ff5a4d;--chip:#161b22;--chip-on:#eef1f5;--chip-on-ink:#10141a;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);--save-ink:#5fd68a;--save-bg:linear-gradient(100deg,rgba(22,163,74,.22),rgba(22,163,74,.06));--save-line:rgba(34,197,94,.32);--hot-ink:#ffab7a;--hot-bg:rgba(255,122,46,.16);--hot-line:rgba(255,122,46,.32);}
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{
     background:var(--bg); color:var(--ink);
     font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
     -webkit-text-size-adjust:100%; line-height:1.45;
-    padding-bottom:calc(28px + env(safe-area-inset-bottom));
+    /* 장치 3: 하단 고정 텔레그램 버튼이 내용을 가리지 않도록 확보 */
+    padding-bottom:calc(96px + env(safe-area-inset-bottom));
   }
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
@@ -60,9 +67,26 @@
     margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:999px;
     width:38px;height:38px;display:grid;place-items:center;font-size:16px;cursor:pointer;color:var(--ink);
   }
-  .stats{display:flex;gap:14px;align-items:center;margin:12px 0 0;color:var(--ink-2);font-size:12.5px;flex-wrap:wrap}
+  .stats{display:flex;gap:10px 14px;align-items:center;margin:12px 0 0;color:var(--ink-2);font-size:12.5px;flex-wrap:wrap}
   .stats b{color:var(--ink);font-weight:800}
   .dot{width:3px;height:3px;border-radius:50%;background:var(--ink-3)}
+
+  /* ── 라이브 표시 (장치 1: 실제 갱신 시각) */
+  .live{
+    display:inline-flex;align-items:center;gap:6px;background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 8px;
+    font-size:11.5px;font-weight:700;color:var(--ink-2);
+  }
+  .live i{
+    width:7px;height:7px;border-radius:50%;background:#22c55e;flex:0 0 auto;
+    box-shadow:0 0 0 0 rgba(34,197,94,.55);animation:pulseDot 2s infinite;
+  }
+  @keyframes pulseDot{
+    0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}
+    70%{box-shadow:0 0 0 6px rgba(34,197,94,0)}
+    100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}
+  }
+  @media (prefers-reduced-motion: reduce){ .live i{animation:none} }
 
   /* ── 검색 */
   .search{margin:16px 0 0;display:grid;gap:8px}
@@ -105,7 +129,7 @@
 
   .card{
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:14px;display:flex;flex-direction:column;gap:9px;box-shadow:var(--shadow);
+    padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);
     transition:transform .12s ease, border-color .12s ease;
   }
   .card:hover{transform:translateY(-1px);border-color:var(--ink-3)}
@@ -114,6 +138,7 @@
   .badge{
     font-size:11px;font-weight:800;letter-spacing:-.01em;padding:3px 8px;border-radius:6px;
     background:rgba(255,61,46,.1);color:var(--brand);border:1px solid rgba(255,61,46,.18);
+    white-space:nowrap;
   }
   .badge.mall{background:rgba(34,158,217,.12);color:#1b8dc4;border-color:rgba(34,158,217,.22)}
   @media (prefers-color-scheme: dark){.badge.mall{color:#63c4ec}}
@@ -121,14 +146,36 @@
   .badge.ship{background:rgba(22,163,74,.12);color:#15803d;border-color:rgba(22,163,74,.2)}
   @media (prefers-color-scheme: dark){.badge.ship{color:#5fd68a}}
   html[data-theme="dark"] .badge.ship{color:#5fd68a}
+
+  /* 장치 1: 긴박감 배지 (실제 데이터 기반) */
+  .badge.hot{
+    background:linear-gradient(135deg,#ff3d2e,#ff8a1e);color:#fff;border-color:transparent;
+    box-shadow:0 2px 8px rgba(255,61,46,.28);
+  }
+  .badge.warm{background:var(--hot-bg);color:var(--hot-ink);border-color:var(--hot-line)}
+  .badge.cool{background:rgba(99,102,241,.12);color:#4f46e5;border-color:rgba(99,102,241,.24)}
+  @media (prefers-color-scheme: dark){.badge.cool{color:#a5b4fc}}
+  html[data-theme="dark"] .badge.cool{color:#a5b4fc}
+
   .time{margin-left:auto;color:var(--ink-3);font-size:11.5px;white-space:nowrap}
 
   .title{font-size:15px;font-weight:700;letter-spacing:-.01em;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .price-row{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
-  .price{font-size:20px;font-weight:900;letter-spacing:-.03em}
+  .price{font-size:21px;font-weight:900;letter-spacing:-.03em}
   .was{color:var(--ink-3);font-size:12.5px;text-decoration:line-through}
-  .pct{color:var(--brand);font-weight:900;font-size:14px}
-  .ship-note{color:var(--ink-3);font-size:11.5px;margin-top:-2px}
+
+  /* 장치 2: 정가 대비 절약액 시각화 */
+  .save{
+    display:flex;align-items:center;gap:8px;
+    background:var(--save-bg);border:1px solid var(--save-line);border-radius:11px;
+    padding:8px 11px;
+  }
+  .save .amt{font-size:12.5px;font-weight:700;color:var(--save-ink);letter-spacing:-.01em;white-space:nowrap}
+  .save .amt b{font-size:19px;font-weight:900;letter-spacing:-.03em;margin-right:2px}
+  .save .sub{margin-left:auto;text-align:right;font-size:11.5px;line-height:1.25;color:var(--ink-2);font-weight:600}
+  .save .sub b{color:var(--save-ink);font-weight:900;font-size:13.5px}
+
+  .ship-note{color:var(--ink-3);font-size:11.5px;margin-top:-2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .cta{
     margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;
     background:var(--brand);color:var(--brand-ink);border-radius:11px;padding:11px;font-weight:800;font-size:14px;
@@ -151,6 +198,30 @@
   footer .links a{color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--line)}
   footer .meta{margin-top:12px;font-size:11.5px;line-height:1.7}
 
+  /* ── 장치 3: 텔레그램 락인 플로팅 버튼 */
+  .fab{
+    position:fixed;z-index:60;
+    right:16px;bottom:calc(16px + env(safe-area-inset-bottom));
+    display:inline-flex;align-items:center;gap:9px;
+    background:linear-gradient(135deg,#2aabee,#1b87bd);color:#fff;
+    border-radius:999px;padding:12px 20px 12px 16px;
+    font-size:13.5px;font-weight:800;letter-spacing:-.01em;
+    box-shadow:0 10px 26px rgba(27,135,189,.42),0 2px 6px rgba(16,24,40,.18);
+    border:1px solid rgba(255,255,255,.22);
+    max-width:calc(100vw - 32px);
+  }
+  .fab .ico{font-size:17px;line-height:1}
+  .fab .txt{display:flex;flex-direction:column;line-height:1.2}
+  .fab .txt small{font-size:10.5px;font-weight:700;opacity:.85;letter-spacing:0}
+  .fab:active{transform:translateY(1px)}
+  @media (max-width:600px){
+    .fab{
+      left:12px;right:12px;justify-content:center;padding:12px 14px;
+      bottom:calc(10px + env(safe-area-inset-bottom));
+    }
+    .fab .txt small{font-size:10px}
+  }
+
   .skeleton{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);height:150px;animation:pulse 1.2s infinite}
   @keyframes pulse{0%,100%{opacity:.6}50%{opacity:1}}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -171,18 +242,20 @@
       <span class="logo">🔥</span>
       <div>
         <h1>꿀템특가 노트 · 실시간 핫딜</h1>
-        <div class="sub">생활용품 특가만 골라 담았습니다 · 할인율·무료배송 기준</div>
+        <div class="sub">생활용품 특가만 골라 담았습니다 · 정가 대비 절약액 기준</div>
       </div>
       <button class="theme-btn" id="themeBtn" type="button" aria-label="화면 테마 바꾸기" title="라이트 / 다크">🌓</button>
     </div>
     <div class="stats">
+      <span class="live"><i></i> <span id="statUpdated" aria-live="polite">실시간 갱신 · 불러오는 중…</span></span>
+      <span class="dot"></span>
       <span>지금 <b id="statCount">0</b>개 특가</span>
       <span class="dot"></span>
       <span>최저 <b id="statMin">-</b></span>
       <span class="dot"></span>
       <span>최대 <b id="statMax">-</b> 할인</span>
       <span class="dot"></span>
-      <span id="statUpdated" aria-live="polite">불러오는 중…</span>
+      <span>최대 <b id="statSave">-</b> 절약</span>
     </div>
 
     <div class="search">
@@ -205,6 +278,7 @@
       <select class="sort" id="sort" aria-label="정렬">
         <option value="new">최신 등록순</option>
         <option value="pct">할인율 높은순</option>
+        <option value="save">절약액 많은순</option>
         <option value="price">낮은 가격순</option>
       </select>
       <span class="result-line" id="resultLine"></span>
@@ -239,6 +313,11 @@
   </footer>
 </div>
 
+<a class="fab" id="fab" href="https://t.me/kkultem_note" target="_blank" rel="noopener" aria-label="텔레그램 실시간 특가 알림 받기 (@kkultem_note)">
+  <span class="ico">✈️</span>
+  <span class="txt">실시간 특가 알림 받기<small>텔레그램 @kkultem_note · 무료</small></span>
+</a>
+
 <script>
 (function(){
   "use strict";
@@ -257,6 +336,7 @@
 
   var $ = function(id){ return document.getElementById(id); };
   var state = { deals:[], filter:"all", q:"", ex:[], sort:"new", updated:null };
+  var REFRESH_MS = 5 * 60 * 1000;   // 5분마다 조용히 새 목록 확인
 
   function store(k,v){ try{ if(v===null){localStorage.removeItem(k);} else {localStorage.setItem(k,v);} }catch(e){} }
   function load(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
@@ -264,6 +344,12 @@
   function won(n){
     if(n===null||n===undefined||isNaN(n)) return "-";
     return Number(n).toLocaleString("ko-KR") + "원";
+  }
+  function hoursOf(iso){
+    if(!iso) return null;
+    var t = new Date(iso).getTime();
+    if(isNaN(t)) return null;
+    return Math.max(0, (Date.now()-t)/3600000);
   }
   function ago(iso){
     if(!iso) return "";
@@ -284,6 +370,26 @@
   }
   function slugOf(d){ return d.mall_slug || MALL_SLUG[d.mall] || ""; }
 
+  /* ── 가격 계산 (deals.json 은 list_price, 혹시 original_price 로 와도 처리) */
+  function listOf(d){
+    var v = (d.list_price !== undefined && d.list_price !== null) ? d.list_price : d.original_price;
+    v = Number(v);
+    return (isFinite(v) && v > 0) ? v : null;
+  }
+  function saveOf(d){
+    var l = listOf(d), p = Number(d.price);
+    if(!l || !isFinite(p)) return null;
+    var s = l - p;
+    return s > 0 ? s : null;
+  }
+  function pctOf(d){
+    var p = Number(d.discount_pct);
+    if(isFinite(p) && p > 0) return Math.round(p);
+    var l = listOf(d), price = Number(d.price);
+    if(l && isFinite(price) && l > price) return Math.round((l - price) / l * 100);
+    return null;
+  }
+
   /* ── 테마: auto → light → dark */
   function applyTheme(mode){
     var html = document.documentElement;
@@ -294,6 +400,57 @@
              btn.title = "테마: " + (mode === "light" ? "라이트" : mode === "dark" ? "다크" : "시스템 자동"); }
   }
   function currentTheme(){ return load(LS.theme) || "auto"; }
+
+  /* ── 장치 1: 실제 데이터에서만 만드는 긴박감 배지 ──────────────────────
+     허위 재고·허위 마감은 만들지 않는다. 아래 네 가지 사실만 쓴다.
+       ① 등록 시각 (posted_at)     ② 할인율 (discount_pct / 정가·판매가)
+       ③ 배송 문구의 날짜 (오늘 출발)  ④ 배송 문구의 구매 수량 제한        */
+  function todayMD(){
+    var n = new Date();
+    return (n.getMonth()+1) + "/" + n.getDate();
+  }
+  function isToday(iso){
+    if(!iso) return false;
+    var t = new Date(iso);
+    if(isNaN(t.getTime())) return false;
+    var n = new Date();
+    return t.getFullYear() === n.getFullYear() && t.getMonth() === n.getMonth() && t.getDate() === n.getDate();
+  }
+  function urgencyBadges(d, ctx){
+    var out = [];
+    var h = hoursOf(d.posted_at);
+    var pct = pctOf(d);
+    var ship = String(d.shipping || "");
+    var isTop = !!(ctx.topId && d.id === ctx.topId && ctx.topPct);
+
+    if(isTop){
+      out.push({cls:"hot", txt:"🏆 최대 할인 " + ctx.topPct + "%"});
+    }
+    // ③ 배송 문구에 실제로 적힌 당일 출발 마감 (예: "오늘출발(오후 1시 전)")
+    var sameDay = ship.match(/오늘\s*출발\s*(?:\(([^)]{1,12})\))?/);
+    if(sameDay){
+      out.push({cls:"cool", txt:"⏰ 오늘출발" + (sameDay[1] ? " " + sameDay[1] : "")});
+    } else if(ship.indexOf(todayMD()) !== -1 && ship.indexOf("출발") !== -1){
+      out.push({cls:"cool", txt:"🚚 오늘(" + todayMD() + ") 출발"});
+    }
+    // ① 실제 등록 시각
+    if(h !== null && h < 3){
+      out.push({cls:"hot", txt:"⚡ 방금 올라온 특가"});
+    } else if(isToday(d.posted_at)){
+      out.push({cls:"warm", txt:"🆕 오늘 등록"});
+    }
+    // ④ 배송 문구에 적힌 구매 수량 제한
+    if(/(1회|1인)\s*1개\s*(구매\s*)?제한|1인\s*1개\s*한정/.test(ship)){
+      out.push({cls:"warm", txt:"⏳ 1인 1개 구매 제한"});
+    }
+    // ② 할인율
+    if(pct && out.length < 2 && !(isTop && pct === ctx.topPct)){
+      if(pct >= 50){ out.push({cls:"hot", txt:"🔥 반값 이하 " + pct + "%↓"}); }
+      else if(pct >= 40){ out.push({cls:"warm", txt:"💥 " + pct + "% 할인"}); }
+    }
+    // 카드당 최대 2개까지만 (제목 영역 확보)
+    return out.slice(0, 2);
+  }
 
   /* ── 렌더 */
   function matches(d){
@@ -312,7 +469,9 @@
   function sorted(list){
     var arr = list.slice();
     if(state.sort === "pct"){
-      arr.sort(function(a,b){ return (b.discount_pct||0)-(a.discount_pct||0); });
+      arr.sort(function(a,b){ return (pctOf(b)||0)-(pctOf(a)||0); });
+    } else if(state.sort === "save"){
+      arr.sort(function(a,b){ return (saveOf(b)||0)-(saveOf(a)||0); });
     } else if(state.sort === "price"){
       arr.sort(function(a,b){ return (a.price||0)-(b.price||0); });
     } else {
@@ -321,22 +480,40 @@
     return arr;
   }
 
-  function card(d){
-    var pct = d.discount_pct;
-    var was = (d.list_price && d.list_price > d.price) ? '<span class="was">' + won(d.list_price) + '</span>' : '';
-    var pctHtml = pct ? '<span class="pct">' + pct + '%</span>' : '';
+  function card(d, ctx){
+    var pct = pctOf(d);
+    var save = saveOf(d);
+    var list = listOf(d);
     var shipBadge = d.free_shipping ? '<span class="badge ship">무료배송</span>' : '';
-    var shipNote = (!d.free_shipping && d.shipping) ? '<div class="ship-note">🚚 ' + esc(d.shipping) + '</div>' : '';
-    var title = esc(d.title);
+    var shipNote = d.shipping ? '<div class="ship-note">🚚 ' + esc(d.shipping) + '</div>' : '';
+
+    var urg = "";
+    urgencyBadges(d, ctx).forEach(function(b){
+      urg += '<span class="badge ' + b.cls + '">' + esc(b.txt) + '</span>';
+    });
+
+    var priceRow = '<span class="price">' + won(d.price) + '</span>' +
+                   (list ? '<span class="was">' + won(list) + '</span>' : '') +
+                   (!save && pct ? '<span class="badge hot">' + pct + '%↓</span>' : '');
+
+    var saveBlock = save ? (
+      '<div class="save">' +
+        '<span class="amt"><b>' + Number(save).toLocaleString("ko-KR") + '원</b> 절약</span>' +
+        '<span class="sub">정가 ' + won(list) + ' → <b>' + pct + '%↓</b></span>' +
+      '</div>'
+    ) : '';
+
     return '' +
       '<article class="card">' +
         '<div class="card-top">' +
           '<span class="badge mall">' + esc(d.mall || "특가") + '</span>' +
           shipBadge +
+          urg +
           '<span class="time">' + ago(d.posted_at) + '</span>' +
         '</div>' +
-        '<h2 class="title">' + title + '</h2>' +
-        '<div class="price-row">' + pctHtml + '<span class="price">' + won(d.price) + '</span>' + was + '</div>' +
+        '<h2 class="title">' + esc(d.title) + '</h2>' +
+        '<div class="price-row">' + priceRow + '</div>' +
+        saveBlock +
         shipNote +
         '<a class="cta" href="' + esc(d.url) + '" target="_blank" rel="noopener sponsored nofollow">특가 바로가기 →</a>' +
       '</article>';
@@ -359,8 +536,18 @@
     $("chips").innerHTML = html;
   }
 
+  function context(){
+    var topId = null, topPct = 0;
+    state.deals.forEach(function(d){
+      var p = pctOf(d) || 0;
+      if(p > topPct){ topPct = p; topId = d.id; }
+    });
+    return {topId: topId, topPct: topPct};
+  }
+
   function render(){
     renderChips();
+    var ctx = context();
     var list = sorted(state.deals.filter(matches));
     var grid = $("grid");
     if(!list.length){
@@ -369,35 +556,43 @@
       $("resultLine").textContent = "";
     } else {
       $("empty").hidden = true;
-      grid.innerHTML = list.map(card).join("");
+      grid.innerHTML = list.map(function(d){ return card(d, ctx); }).join("");
       $("resultLine").textContent = list.length + "개 표시";
     }
     var prices = state.deals.map(function(d){return d.price||0;}).filter(Boolean);
-    var pcts = state.deals.map(function(d){return d.discount_pct||0;});
+    var pcts = state.deals.map(function(d){return pctOf(d)||0;});
+    var saves = state.deals.map(function(d){return saveOf(d)||0;});
     $("statCount").textContent = state.deals.length;
     $("statMin").textContent = prices.length ? won(Math.min.apply(null,prices)) : "-";
     $("statMax").textContent = pcts.length ? Math.max.apply(null,pcts) + "%" : "-";
+    $("statSave").textContent = Math.max.apply(null, saves) ? won(Math.max.apply(null, saves)) : "-";
   }
 
   /* ── 데이터 */
-  function loadDeals(){
+  function stamp(iso){
+    var dt = iso ? new Date(iso) : new Date();
+    if(isNaN(dt.getTime())) dt = new Date();
+    var txt = (dt.getMonth()+1) + "월 " + dt.getDate() + "일 " +
+              String(dt.getHours()).padStart(2,"0") + ":" + String(dt.getMinutes()).padStart(2,"0");
+    return txt;
+  }
+  function loadDeals(quiet){
     fetch("deals.json?t=" + Date.now(), {cache:"no-store"})
       .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then(function(data){
         state.deals = (data.deals || []).filter(function(d){ return d && d.url && d.title; });
         state.updated = data.generated_at || null;
-        var dt = state.updated ? new Date(state.updated) : new Date();
-        var txt = (dt.getMonth()+1) + "월 " + dt.getDate() + "일 " + String(dt.getHours()).padStart(2,"0") + ":" + String(dt.getMinutes()).padStart(2,"0") + " 기준";
-        $("statUpdated").textContent = "업데이트 " + txt;
-        $("metaUpdated").textContent = "특가 목록 최종 갱신: " + txt + " (자동 갱신)";
+        $("statUpdated").textContent = "실시간 갱신 · " + stamp(state.updated) + " 기준";
+        $("metaUpdated").textContent = "특가 목록 최종 갱신: " + stamp(state.updated) + " (30분마다 자동 갱신)";
         render();
       })
       .catch(function(err){
+        if(quiet) return;
         $("grid").innerHTML = "";
         $("empty").hidden = false;
         $("empty").querySelector("b").textContent = "특가 목록을 불러오지 못했어요";
         $("empty").querySelector("span").textContent = "잠시 뒤 새로고침해 주세요. (" + err.message + ")";
-        $("statUpdated").textContent = "불러오기 실패";
+        $("statUpdated").textContent = "실시간 갱신 · 불러오기 실패";
       });
   }
 
@@ -414,6 +609,7 @@
     state.q = q.value.trim();
     state.ex = ex.value.split(",").map(function(s){return s.trim().toLowerCase();}).filter(Boolean);
     state.sort = load(LS.sort) || "new";
+    if(!$("sort").querySelector('option[value="' + state.sort + '"]')) state.sort = "new";
     $("sort").value = state.sort;
     var savedChip = load(LS.chip);
     if(savedChip && CHIPS.some(function(c){return c.id===savedChip;})) state.filter = savedChip;
@@ -451,6 +647,15 @@
     });
 
     loadDeals();
+
+    // 5분마다 조용히 새 목록 반영 (탭이 화면에 보일 때만)
+    setInterval(function(){
+      if(document.visibilityState === "visible") loadDeals(true);
+    }, REFRESH_MS);
+    // 상대 시각("3시간 전")도 함께 늙도록 1분마다 다시 그린다
+    setInterval(function(){
+      if(document.visibilityState === "visible" && state.deals.length) render();
+    }, 60000);
   }
   if(document.readyState === "loading"){ document.addEventListener("DOMContentLoaded", init); } else { init(); }
 })();
