@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T04:38:45+09:00",
+ "generated_at": "2026-12-18T08:29:10+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 14,
+ "count": 15,
  "deals": [
   {
    "id": "kkultem_note/579",
@@ -313,6 +313,28 @@
     "reached": "link.auction.co.kr",
     "tracked": true,
     "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/358",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "슈라모드 방한 슬리퍼 6종 균일 행사 (사이즈·색상 선택)",
+   "price": 8900,
+   "list_price": 17800,
+   "discount_pct": 50,
+   "shipping": "무료배송(12/16 이내 도착확률 88%)",
+   "free_shipping": true,
+   "posted_at": "2026-12-13T16:40:36+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2834593504",
+   "target": "https://www.lotteon.com/p/product/LO2834593504",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
    }
   }
  ]
