@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>꿀템노트 · 전 채널 모아보기 (@kkultem_note_kr)</title>
+<meta name="description" content="꿀템노트(@kkultem_note_kr)의 모든 채널을 한 곳에서. 텔레그램 특가 채널, 네이버 크리에이터샵, 실시간 핫딜, 블로그, 유튜브, 인스타그램, 페이스북, 전자책까지 바로가기.">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="꿀템노트 · 전 채널 모아보기">
+<meta property="og:description" content="매일 실시간 초특가 · 생활 꿀템 · AI 수익화 기록. 꿀템노트의 모든 채널 바로가기.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+<style>
+  :root{
+    --bg:#f5f6f8; --bg-glow:rgba(255,61,46,.10);
+    --card:#ffffff; --ink:#15181d; --ink-2:#4b5563; --ink-3:#8b93a1;
+    --line:#e5e8ee; --brand:#ff3d2e; --brand-2:#ff7a2e;
+    --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+    --shadow-hover:0 2px 4px rgba(16,24,40,.08),0 12px 28px rgba(16,24,40,.10);
+    --radius:18px;
+    --top-bg:linear-gradient(135deg,rgba(255,61,46,.10),rgba(255,122,46,.08));
+    --top-line:rgba(255,61,46,.28);
+    --tg:#229ed9; --ig:#c13584; --yt:#e62117; --fb:#1877f2; --nv:#03c75a;
+    --km:#ff6a00; --tt:#ff5b26; --bp:#ff7a1a; --tgop:#e62117;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1116; --bg-glow:rgba(255,90,77,.12);
+      --card:#161b22; --ink:#eef1f5; --ink-2:#b3bcc9; --ink-3:#7d8798;
+      --line:#242c37; --brand:#ff5a4d; --brand-2:#ffab7a;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+      --shadow-hover:0 2px 4px rgba(0,0,0,.5),0 12px 30px rgba(0,0,0,.4);
+      --top-bg:linear-gradient(135deg,rgba(255,90,77,.14),rgba(255,122,46,.10));
+      --top-line:rgba(255,90,77,.34);
+    }
+  }
+  html[data-theme="light"]{
+    --bg:#f5f6f8; --bg-glow:rgba(255,61,46,.10);
+    --card:#ffffff; --ink:#15181d; --ink-2:#4b5563; --ink-3:#8b93a1;
+    --line:#e5e8ee; --brand:#ff3d2e; --brand-2:#ff7a2e;
+    --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+    --shadow-hover:0 2px 4px rgba(16,24,40,.08),0 12px 28px rgba(16,24,40,.10);
+    --top-bg:linear-gradient(135deg,rgba(255,61,46,.10),rgba(255,122,46,.08));
+    --top-line:rgba(255,61,46,.28);
+  }
+  html[data-theme="dark"]{
+    --bg:#0e1116; --bg-glow:rgba(255,90,77,.12);
+    --card:#161b22; --ink:#eef1f5; --ink-2:#b3bcc9; --ink-3:#7d8798;
+    --line:#242c37; --brand:#ff5a4d; --brand-2:#ffab7a;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+    --shadow-hover:0 2px 4px rgba(0,0,0,.5),0 12px 30px rgba(0,0,0,.4);
+    --top-bg:linear-gradient(135deg,rgba(255,90,77,.14),rgba(255,122,46,.10));
+    --top-line:rgba(255,90,77,.34);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100dvh;
+    background:
+      radial-gradient(900px 480px at 50% -120px, var(--bg-glow), transparent 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    -webkit-text-size-adjust:100%;
+    line-height:1.45;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .wrap{
+    width:100%;
+    max-width:480px;
+    margin:0 auto;
+    padding:28px 16px calc(28px + env(safe-area-inset-bottom));
+  }
+  @media (min-width:640px){
+    .wrap{padding:48px 20px 40px}
+  }
+
+  /* ── 헤더 */
+  header{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:8px 0 6px}
+  .avatar{
+    width:78px;height:78px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;font-size:38px;line-height:1;
+    box-shadow:0 8px 22px rgba(255,61,46,.28), 0 0 0 4px var(--card);
+    margin-bottom:4px;
+  }
+  h1{font-size:23px;margin:0;letter-spacing:-.02em;font-weight:800}
+  .handle{color:var(--brand);font-size:14px;font-weight:700;letter-spacing:-.01em}
+  .tagline{color:var(--ink-2);font-size:14px;font-weight:500;margin:2px 0 0}
+
+  .theme-btn{
+    position:fixed;top:calc(12px + env(safe-area-inset-top));right:12px;z-index:10;
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    width:40px;height:40px;display:grid;place-items:center;font-size:17px;cursor:pointer;color:var(--ink);
+    box-shadow:var(--shadow);
+  }
+  .theme-btn:active{transform:scale(.96)}
+
+  /* ── 섹션 */
+  section{margin-top:26px}
+  .sec-head{display:flex;align-items:center;gap:8px;margin:0 2px 10px}
+  .sec-head .bar{width:4px;height:16px;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--brand-2));flex:0 0 auto}
+  .sec-head h2{font-size:15px;margin:0;letter-spacing:-.02em;font-weight:800}
+  .sec-head .cnt{color:var(--ink-3);font-size:12px;font-weight:600;margin-left:auto}
+  .sec-sub{color:var(--ink-3);font-size:12px;margin:-4px 2px 10px}
+
+  .list{display:flex;flex-direction:column;gap:10px}
+
+  /* ── 카드 */
+  .card{
+    display:flex;align-items:center;gap:12px;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:13px 14px;min-height:68px;
+    color:var(--ink);text-decoration:none;
+    box-shadow:var(--shadow);
+    transition:transform .12s ease,border-color .12s ease,box-shadow .12s ease;
+    position:relative;overflow:hidden;
+  }
+  .card:hover{transform:translateY(-1px);border-color:var(--ink-3);box-shadow:var(--shadow-hover)}
+  .card:active{transform:scale(.99)}
+  .card:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+  .card.top{
+    background:var(--top-bg),var(--card);
+    border-color:var(--top-line);
+  }
+  .card.top::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+    background:linear-gradient(180deg,var(--brand),var(--brand-2));
+  }
+
+  .ico{
+    flex:0 0 auto;width:46px;height:46px;border-radius:13px;
+    display:grid;place-items:center;font-size:22px;line-height:1;
+    background:rgba(127,127,127,.10);border:1px solid var(--line);
+  }
+  .ico.tg{background:rgba(34,158,217,.13);border-color:rgba(34,158,217,.28)}
+  .ico.nv{background:rgba(3,199,90,.13);border-color:rgba(3,199,90,.28)}
+  .ico.hot{background:rgba(255,61,46,.12);border-color:rgba(255,61,46,.26)}
+  .ico.bp{background:rgba(255,122,26,.14);border-color:rgba(255,122,26,.28)}
+  .ico.tt{background:rgba(255,91,38,.14);border-color:rgba(255,91,38,.28)}
+  .ico.yt{background:rgba(230,33,23,.12);border-color:rgba(230,33,23,.26)}
+  .ico.ig{background:rgba(193,53,132,.13);border-color:rgba(193,53,132,.28)}
+  .ico.fb{background:rgba(24,119,242,.13);border-color:rgba(24,119,242,.28)}
+  .ico.km{background:rgba(255,106,0,.13);border-color:rgba(255,106,0,.28)}
+
+  .txt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
+  .t{font-size:15.5px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .t .pill{
+    font-size:10px;font-weight:800;letter-spacing:.02em;
+    color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    border-radius:999px;padding:2px 7px;line-height:1.35;
+  }
+  .d{font-size:12.5px;color:var(--ink-2);font-weight:500;letter-spacing:-.01em;line-height:1.45}
+  .arrow{flex:0 0 auto;color:var(--ink-3);font-size:20px;font-weight:700;line-height:1;padding-left:2px}
+
+  /* ── 푸터 */
+  footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line)}
+  .notice{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:13px 14px;color:var(--ink-3);font-size:11.5px;line-height:1.65;
+  }
+  .notice b{color:var(--ink-2)}
+  .meta{margin-top:12px;text-align:center;color:var(--ink-3);font-size:11px;line-height:1.7}
+  .meta a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line)}
+
+  @media (prefers-reduced-motion: reduce){
+    .card{transition:none}
+  }
+</style>
+</head>
+<body>
+<button class="theme-btn" id="themeBtn" type="button" aria-label="화면 테마 바꾸기" title="라이트 / 다크">🌓</button>
+
+<div class="wrap">
+  <header>
+    <div class="avatar" aria-hidden="true">🛒</div>
+    <h1>꿀템노트</h1>
+    <div class="handle">@kkultem_note_kr</div>
+    <p class="tagline">매일 실시간 초특가 · 생활 꿀템 · AI 수익화 기록</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="sec-top">
+      <div class="sec-head"><span class="bar" aria-hidden="true"></span><h2 id="sec-top">핵심 수익화·쇼핑 링크</h2><span class="cnt">4</span></div>
+      <div class="list">
+        <a class="card top" href="https://t.me/kkultem_note" target="_blank" rel="noopener noreferrer">
+          <span class="ico tg" aria-hidden="true">✈️</span>
+          <span class="txt">
+            <span class="t">텔레그램 특가 채널 <span class="pill">TOP</span></span>
+            <span class="d">꿀템특가 노트 · 매일 실시간 3만원 이하 초특가·할인 알림</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card top" href="https://cshop.naver.com/kkultem_note_kr" target="_blank" rel="noopener noreferrer">
+          <span class="ico nv" aria-hidden="true">🛍️</span>
+          <span class="txt">
+            <span class="t">네이버 크리에이터샵 <span class="pill">TOP</span></span>
+            <span class="d">꿀템노트 · 릴스 속 꿀템·추천 상품 한눈에 보기</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card top" href="https://bluefigo-lgtm.github.io/kkultem-hotdeal/" target="_blank" rel="noopener noreferrer">
+          <span class="ico hot" aria-hidden="true">🔥</span>
+          <span class="txt">
+            <span class="t">실시간 특가 모아보기 <span class="pill">TOP</span></span>
+            <span class="d">핫딜 웹페이지 · 지금 뜨는 오늘의 핫딜 총정리</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card top" href="https://moneytrend-note.blogspot.com" target="_blank" rel="noopener noreferrer">
+          <span class="ico bp" aria-hidden="true">📝</span>
+          <span class="txt">
+            <span class="t">머니트렌드 노트 블로그 <span class="pill">TOP</span></span>
+            <span class="d">생활비 절약·연말정산·꿀템 비교 총정리</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-blog">
+      <div class="sec-head"><span class="bar" aria-hidden="true"></span><h2 id="sec-blog">블로그</h2><span class="cnt">1</span></div>
+      <div class="list">
+        <a class="card" href="https://moneytrend-note.tistory.com" target="_blank" rel="noopener noreferrer">
+          <span class="ico tt" aria-hidden="true">📚</span>
+          <span class="txt">
+            <span class="t">머니트렌드 노트 (티스토리)</span>
+            <span class="d">생활비 절약·꿀템 비교 정리</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-yt">
+      <div class="sec-head"><span class="bar" aria-hidden="true"></span><h2 id="sec-yt">유튜브 &amp; 콘텐츠 채널</h2><span class="cnt">4</span></div>
+      <div class="list">
+        <a class="card" href="https://www.youtube.com/channel/UCIbfXMmCXnsMjDypTLdtz4Q" target="_blank" rel="noopener noreferrer">
+          <span class="ico yt" aria-hidden="true">▶️</span>
+          <span class="txt">
+            <span class="t">유튜브 · 피클로 돈 벌었다</span>
+            <span class="d">AI 수익화 실험기 쇼츠</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card" href="https://www.youtube.com/@thedalbitlofi" target="_blank" rel="noopener noreferrer">
+          <span class="ico yt" aria-hidden="true">🌙</span>
+          <span class="txt">
+            <span class="t">유튜브 · 달빛 로파이 <span class="d" style="display:inline;font-weight:700">@thedalbitlofi</span></span>
+            <span class="d">세계 야경·감성 로파이 믹스</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card" href="https://www.youtube.com/channel/UCCXJPO8H_YXO4TJ8rgD614w" target="_blank" rel="noopener noreferrer">
+          <span class="ico yt" aria-hidden="true">🌍</span>
+          <span class="txt">
+            <span class="t">유튜브 · 지구한바퀴 여행노트</span>
+            <span class="d">AI 여행 브이로그</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card" href="https://www.youtube.com/channel/UCfl8XADI0H__0hUcCVBOo_g" target="_blank" rel="noopener noreferrer">
+          <span class="ico yt" aria-hidden="true">✂️</span>
+          <span class="txt">
+            <span class="t">유튜브 · 1분 꿀템노트</span>
+            <span class="d">기존 쇼츠 아카이브</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-sns">
+      <div class="sec-head"><span class="bar" aria-hidden="true"></span><h2 id="sec-sns">SNS &amp; 전자책</h2><span class="cnt">3</span></div>
+      <div class="list">
+        <a class="card" href="https://www.instagram.com/kkultem_note_kr/" target="_blank" rel="noopener noreferrer">
+          <span class="ico ig" aria-hidden="true">📸</span>
+          <span class="txt">
+            <span class="t">인스타그램 <span class="d" style="display:inline;font-weight:700">@kkultem_note_kr</span></span>
+            <span class="d">릴스·카드뉴스</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card" href="https://www.facebook.com/kkyu.kim.2025" target="_blank" rel="noopener noreferrer">
+          <span class="ico fb" aria-hidden="true">👍</span>
+          <span class="txt">
+            <span class="t">페이스북 · KKyu Kim</span>
+            <span class="d">달빛 로파이 전 회차 공유</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="card" href="https://kmong.com/gig/891650" target="_blank" rel="noopener noreferrer">
+          <span class="ico km" aria-hidden="true">📕</span>
+          <span class="txt">
+            <span class="t">크몽 전자책</span>
+            <span class="d">머니트렌드 실전 가이드</span>
+          </span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="notice">
+      <b>제휴 고지</b> · 이 페이지의 일부 링크는 네이버 쇼핑 커넥트·링크프라이스 등 제휴 활동의 일환으로, 구매·판매 발생 시 일정액의 수수료를 제공받을 수 있습니다.
+    </div>
+    <div class="meta">
+      꿀템노트 · 전 채널 모아보기<br>
+      <a href="https://bluefigo-lgtm.github.io/kkultem-hotdeal/" target="_blank" rel="noopener noreferrer">실시간 핫딜 페이지</a> · <a href="https://t.me/kkultem_note" target="_blank" rel="noopener noreferrer">텔레그램 @kkultem_note</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var KEY = "kkultem_links_theme";
+  var html = document.documentElement;
+  function apply(mode){
+    if(mode === "light" || mode === "dark"){ html.setAttribute("data-theme", mode); }
+    else { html.removeAttribute("data-theme"); }
+  }
+  try { var saved = localStorage.getItem(KEY); if(saved) apply(saved); } catch(e){}
+  var btn = document.getElementById("themeBtn");
+  btn.addEventListener("click", function(){
+    var cur = html.getAttribute("data-theme");
+    if(!cur){
+      cur = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    var next = cur === "dark" ? "light" : "dark";
+    apply(next);
+    try { localStorage.setItem(KEY, next); } catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
