@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:46:01+09:00",
+ "generated_at": "2026-12-23T10:11:35+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
@@ -7,6 +7,116 @@
  },
  "count": 15,
  "deals": [
+  {
+   "id": "kkultem_note/879",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·50%↓] 아이깨끗해X헬로키티 핸드워시 대용량 리필 4.5L 1개 (공식 아이깨끗해·G마켓 쿠폰 적용가)",
+   "price": 24900,
+   "list_price": 49810,
+   "discount_pct": 50,
+   "shipping": "공식 아이깨끗해(라이온코리아)·스타배송·가격비교 끝 온라인 최저가 발견·가격인하! 오늘 2,380원 저렴해졌어요·단일 구성(4.5L 리필 1개)·쿠폰가 24,900원(기존가 49,810원·G마켓 추가할인 -11,960원·[누구나] 라이온 26% 중복쿠폰 -12,950원)·무료배송(1.5만원 이상 구매 시·24,900원 조건 충족)·스타배송 내일 12/24(목) 도착보장(오늘 밤 12시 전·강남구 역삼동 기준)·해외배송 가능·평점 4.7(상품평 1,780개)·상품문의 109·8대 카드사 라이온 10% 결제할인가 22,410원은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-23T08:47:30+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4532626746&u_id=tg_1223_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4532626746",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/878",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·55%↓] 스탠다드 호텔 구스이불 사계절/간절기/겨울용 SS/Q/K (공식 바운티풀·G마켓 쿠폰 적용가)",
+   "price": 59420,
+   "list_price": 132900,
+   "discount_pct": 55,
+   "shipping": "공식 바운티풀·오늘출발 오후 1시 전 주문 시·내일 12/24(목) 도착 확률 90%(12/26 96%)·무료배송 CJ택배(조건 없음)·쿠폰가 59,420원(기존가 132,900원·판매자할인 -63,000원·[누구나] 슬기로운생활 15% 할인쿠폰 -10,480원)·사이즈 SS/Q/K·색상 선택 옵션·국내배송만 가능·평점 4.4(상품평 229개)·상품문의 13·하나카드 1,500원 결제할인가 57,920원은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-23T08:47:25+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1849141450&u_id=tg_1223_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=1849141450",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/877",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·56%↓] 독일 오스벨 인덕션 플레이팅팬 4종 세트 IH 28cm (낮은팬+깊은팬+실리콘 받침대+손잡이·딜 행사 특가·할인가)",
+   "price": 56560,
+   "list_price": 130000,
+   "discount_pct": 56,
+   "shipping": "오스벨·스타배송·G마켓 최저가! 상품이에요·월간쇼핑·상품01 구성(낮은팬+깊은팬+실리콘 받침대+손잡이 세트·지름 28cm·알루미늄+스테인리스 세라믹 코팅·국내생산)·할인가 56,560원(기존가 130,000원·판매자할인 -67,500원·G마켓 추가할인 -5,940원)·무료배송(1.5만원 이상 구매 시·56,560원 조건 충족)·스타배송 내일 12/24(목) 도착보장(오늘 밤 12시 전·강남구 역삼동 기준)·평점 4.8(상품평 17개)·상품문의 2·꼭현대·스마일카드 7% 결제할인가 52,610원은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-23T08:47:20+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4848970934&u_id=tg_1223_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4848970934",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/876",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·58%↓] 세타필 모이스춰라이징 크림 250g 2개 + 세타필 80ml 소분 용기 1개 (공식·G마켓 쿠폰 적용가)",
+   "price": 15900,
+   "list_price": 38400,
+   "discount_pct": 58,
+   "shipping": "공식 세타필·갈더마코리아-스타배송·가격비교 끝 온라인 최저가 발견·가격인하! 어제부터 7,350원 저렴해졌어요·상품01 구성(250g×2개+80ml 소분 용기 1개)·쿠폰가 15,900원(기존가 38,400원)·무료배송(1.5만원 이상 구매 시·15,900원 조건 충족)·스타배송 내일 12/24(목) 도착보장(오늘 밤 12시 전·강남구 역삼동 기준)·해외배송 가능·평점 4.7(상품평 424개)·상품문의 6",
+   "free_shipping": true,
+   "posted_at": "2026-12-23T08:47:15+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4541974332&u_id=tg_1223_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4541974332",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/875",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·62%↓] 아임비타 멀티비타민미네랄 올인원 3박스(3개월) (공식 종근당건강·G마켓 쿠폰 적용가)",
+   "price": 16900,
+   "list_price": 45000,
+   "discount_pct": 62,
+   "shipping": "공식 종근당건강·종근당건강-스타배송·가격비교 끝 온라인 최저가 발견·단일 구성(1일 1정·1정 1.65g×30정×3박스=90정·3개월분·1정당 188원)·쿠폰가 16,900원(기존가 45,000원)·무료배송(1.5만원 이상 구매 시·16,900원 조건 충족)·스타배송 내일 12/24(목) 도착보장(오늘 밤 12시 전·강남구 역삼동 기준)·해외배송 가능·원산지 상세설명 참조·평점 4.7(상품평 1,452개)·상품문의 25·신한·국민·삼성·현대카드 10% 결제할인가 15,210원은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-23T08:47:01+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4709775156&u_id=tg_1223_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4709775156",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
   {
    "id": "kkultem_note/872",
    "mall": "G마켓",
@@ -130,116 +240,6 @@
    "posted_at": "2026-12-22T22:45:23+09:00",
    "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4898732486&u_id=tg_1222_2230",
    "target": "https://item.gmarket.co.kr/Item?goodscode=4898732486",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/866",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·50%↓] 심플 라운드넥 니트 롱 스커트 셋업 (나인식스뉴욕·G마켓 쿠폰 적용가)",
-   "price": 31900,
-   "list_price": 63800,
-   "discount_pct": 50,
-   "shipping": "DS패션·나인식스뉴욕·브랜드 여성의류 G마켓 베스트·월간쇼핑·쿠폰가 31,900원(기존가 63,800원)·색상·사이즈 선택 옵션·무료배송 롯데택배(조건 없음)·국내배송만 가능·평점 3.0(상품평 1개·신상품)·상품문의 0·꼭현대카드·스마일카드 7% 결제할인가 29,670원은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-22T20:50:22+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4862252267&u_id=tg_1222_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4862252267",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/865",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·50%↓] 바이오코어 피부면역 유산균 30포 3박스(3개월) (공식·영양제·G마켓 쿠폰 적용가)",
-   "price": 24900,
-   "list_price": 50000,
-   "discount_pct": 50,
-   "shipping": "CJ웰케어·공식 바이오코어·스타배송·가격비교 끝 온라인 최저가 발견·가격인하! 오늘 8,110원 저렴해졌어요·쿠폰가 24,900원(기존가 50,000원·쿠폰 전 29,900원)·단일 구성(30포×3박스=90포·3개월분)·무료배송(1.5만원 이상 구매 시·24,900원 조건 충족)·내일 12/23(수) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·해외배송 가능·평점 4.7(상품평 338개)·상품문의 6·2만원 이상 결제 시 최대 7% 결제할인(꼭현대카드·스마일카드)은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-22T20:50:10+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4355518251&u_id=tg_1222_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4355518251",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/864",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·52%↓] 트윅스 싱글 46g 24입 (초콜릿·스타배송)",
-   "price": 17970,
-   "list_price": 37920,
-   "discount_pct": 52,
-   "shipping": "마즈코리아·스타배송·월간쇼핑·가격비교 끝 온라인 최저가 발견·가격인하! 오늘 3,790원 저렴해졌어요·쿠폰가 17,970원(기존가 37,920원·쿠폰 전 22,900원)·단일 구성(46g×24입=1,104g·1입당 749원)·무료배송(1.5만원 이상 구매 시·17,970원 조건 충족)·내일 12/23(수) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·해외배송 가능·평점 4.7(상품평 733개)·상품문의 14·2만원 이상 결제 시 최대 7% 결제할인(꼭현대카드·스마일카드)은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-22T20:50:05+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4827647814&u_id=tg_1222_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4827647814",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/863",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·75%↓] 울트라웜 융기모 코듀로이 데님팬츠 (숏/롱·저스트원·G마켓 쿠폰 적용가)",
-   "price": 28060,
-   "list_price": 116900,
-   "discount_pct": 75,
-   "shipping": "저스트원(JUSTONE몰)·월간쇼핑·쿠폰가 28,060원(기존가 116,900원)·색상·사이즈(숏/롱) 선택 옵션·무료배송 CJ택배(조건 없음)·국내배송만 가능·원산지 중국·평점 3.0(상품평 3개·신상품)·상품문의 6·꼭현대카드·스마일카드 7% 결제할인가 26,100원은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-22T20:50:00+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4912644304&u_id=tg_1222_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4912644304",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/862",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·75%↓] 비버리힐스폴로클럽 여성 폴로 꽈배기 니트 가디건 TK291 (공식·G마켓 쿠폰 적용가)",
-   "price": 19900,
-   "list_price": 82900,
-   "discount_pct": 75,
-   "shipping": "주식회사폴로클럽·공식 비버리힐즈폴로클럽·브랜드 여성의류 G마켓 베스트·월간쇼핑·쿠폰가 19,900원(기존가 82,900원·옵션가 24,870원·G마켓 쿠폰 적용 시 19,900원)·색상 7종(C01화이트·C03네이비·C07베이지·C08브라운·C10그린·C15그레이·C31핫핑크)+사이즈 선택 옵션(옵션가 24,870원 동일)·무료배송 CJ택배(조건 없음)·내일 12/23(수) 출발 예정·12/24(목) 도착 확률 99%·국내배송만 가능·원산지 중국·평점 5.0(상품평 5개·신상품)·상품문의 0·10만원 이상 결제 시 최대 2,000원 결제할인(하나카드)은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-22T20:49:55+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4880145861&u_id=tg_1222_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4880145861",
    "source": "kkultem_note",
    "verify": {
     "ok": true,
