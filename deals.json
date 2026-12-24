@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T00:54:31+09:00",
+ "generated_at": "2026-12-25T06:12:53+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 16,
+ "count": 17,
  "deals": [
   {
    "id": "kkultem_note/943",
@@ -49,6 +49,28 @@
     "reached": "link.gmarket.co.kr",
     "tracked": true,
     "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/940",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "[반값·85%↓] 테팔 플래티늄 원형 그릴팬 (Platium Grillplate) (릴레이 특가·가스레인지 전용·무료배송)",
+   "price": 18900,
+   "list_price": 129000,
+   "discount_pct": 85,
+   "shipping": "테팔·롯데ON 쇼핑특가 릴레이 특가·정가 129,000원→18,900원(85%↓)·단일 구성(원형 그릴팬 1개·가스레인지 전용·인덕션 사용 불가·식기세척기 사용 가능)·무료배송·12/31(목) 이내 도착확률 97%·1일 최대 100개 구매 제한·평점 4.8(리뷰 292건)·월간구매 28·판매자 (주)빅픽처코퍼레이션·제조사 그룹세브코리아/중국·L.POINT 최대 9P 적립·삼성월렛 최대 8% 혜택은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-24T20:44:42+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2533391399&u_id=tg_1224_2030",
+   "target": "https://www.lotteon.com/p/product/LO2533391399",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
    }
   },
   {
