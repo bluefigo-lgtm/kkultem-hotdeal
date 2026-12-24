@@ -1,12 +1,100 @@
 {
- "generated_at": "2026-12-24T17:35:38+09:00",
+ "generated_at": "2026-12-25T00:54:31+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 14,
+ "count": 16,
  "deals": [
+  {
+   "id": "kkultem_note/943",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "·43%↓] 코카콜라 제로 190ml 30캔 + 코카콜라 제로 레몬라임 190ml 30캔 + 사은품 파우치 (공식·스타배송·G마켓 쿠폰 적용가)",
+   "price": 25780,
+   "list_price": 45900,
+   "discount_pct": 43,
+   "shipping": "공식 코카콜라·스타배송·쿠폰가 25,780원(기존가 45,900원·43%↓·가격인하! 평소보다 더 저렴해졌어요)·단일 구성(제로 190ml 30캔+제로 레몬라임 190ml 30캔+코카콜라 뽀글이파우치 사은품·상품01 기준)·온라인 최저가 발견·무료배송(1.5만원 이상 구매 시·25,780원 조건 충족)·스타배송 내일(금) 12/25 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·국내배송만 가능·평점 4.7(상품평 235개)·꼭멤버 5%·꼭현대카드 7% 추가 적립은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-24T22:45:23+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4815919229&u_id=tg_1224_2230",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4815919229",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/942",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·56%↓] 벤딕트 맥세이프 차량용 핸드폰 거치대 에어로락 (공식·스타배송·G마켓 쿠폰 적용가)",
+   "price": 16260,
+   "list_price": 37800,
+   "discount_pct": 56,
+   "shipping": "공식 벤딕트·판매자스타배송·쿠폰가 16,260원(기존가 37,800원·56%↓)·단일 구성(단품 기준·세트는 맥세이프링 추가 +5,900원 옵션)·온라인 최저가 발견·무료배송(조건 없음)·12/27(일) 도착보장(강남구 역삼동 기준)·국내배송만 가능·평점 4.8(상품평 97개)·상품문의 9·꼭멤버 5%·꼭현대카드 7% 추가 적립 및 하나카드 5만원 이상 최대 1,500원 결제할인은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-24T22:45:18+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4570862150&u_id=tg_1224_2230",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4570862150",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/939",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "·43%↓] 동원 진국 사골곰탕 500g 20개 (총 10kg·공식·스타배송·G마켓 쿠폰 적용가)",
+   "price": 17550,
+   "list_price": 31280,
+   "discount_pct": 43,
+   "shipping": "동원 공식·동원에프앤비스타배송·G마켓 최저가!·쿠폰가 17,550원(기존가 31,280원·43%↓·100g당 176원)·상품01 단일가(진국 사골곰탕 500g 20개·상품02~07은 다른 제품 옵션)·무료배송(1.5만원 이상 구매 시·17,550원 조건 충족)·스타배송 내일(금) 12/25 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·국내배송만 가능·평점 4.6(상품평 674개)·상품문의 6·동원 7% 결제할인가 16,330원·꼭멤버 5%·꼭현대카드 7% 추가 적립은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-24T18:46:46+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2130371391&u_id=tg_1224_1830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=2130371391",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/938",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·51%↓] 들기름김식탁 20P(8매) 에코패키지 2세트 (총 40p·동원 공식·스타배송·쿠폰가 11,490원+배송비 3,000원=실구매 14,490원·G마켓 쿠폰 적용가)",
+   "price": 14490,
+   "list_price": 30000,
+   "discount_pct": 51,
+   "shipping": "동원 공식·동원에프앤비스타배송·쿠폰가 11,490원(기존가 30,000원·표시 61%↓)·단일 구성(들기름김식탁 20P(8매) 에코패키지 2세트·총 40p)·무료배송 조건 1.5만원 이상 미달로 배송비 3,000원 별도 → 합산 실구매 14,490원(51%↓)·스타배송 내일(금) 12/25 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·평점 4.7(상품평 19,864개)·해외배송 가능·동원 7% 결제할인가 10,690원·꼭멤버 5%·꼭현대카드 7% 추가 적립은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-24T18:46:40+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1872449267&u_id=tg_1224_1830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=1872449267",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
   {
    "id": "kkultem_note/935",
    "mall": "G마켓",
@@ -162,94 +250,6 @@
    }
   },
   {
-   "id": "kkultem_note/928",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "대호 코코아차 1kg 핫쵸코 핫초코 카카오분말 초코라떼",
-   "price": 6000,
-   "list_price": 7490,
-   "discount_pct": 19,
-   "shipping": "무료배송 CJ택배(조건 없음)·12/28(월) 출발 예정·12/29(화) 도착 99%·평점 4.6(상품평 13개)·상품문의 1·G마켓 최저가·쿠폰가 6,000원(판매가 7,490원·20% 할인쿠폰 1,490원·1,000원 이상 구매 시 최대 50만원·~12/31)·단일상품(모델명 단일)·판매자 셀러허브샵",
-   "free_shipping": true,
-   "posted_at": "2026-12-24T13:44:03+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3564422388&u_id=tg_1224_1330",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=3564422388",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/927",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "·42%↓] 하이뮨 프로틴 밸런스 액티브 22g 바닐라봉봉 ZERO 250ml×18입 1박스 (공식 일동후디스·G마켓 쿠폰 적용가)",
-   "price": 17930,
-   "list_price": 31120,
-   "discount_pct": 42,
-   "shipping": "공식 일동후디스(주)·가격비교 끝 온라인 최저가 발견·가격인하! 오늘 7,650원 저렴해졌어요·쿠폰가 17,930원(기존가 31,120원·쿠폰 적용 전 22,120원)·단일 구성(하이뮨 프로틴 밸런스 액티브 22g 바닐라봉봉 ZERO 250ml×18입 1박스·소비기한 27/3/14)·무료배송 한진택배(조건 없음)·12/28(월) 출발 예정·12/29(화)까지 도착 확률 91%·최대구매수량 1일 1개·국내배송만 가능·평점 4.7(상품평 1,225개)·상품문의 9·하나카드 5만원 이상 최대 1,500원 결제할인·꼭멤버 5%·꼭현대카드 7% 추가 적립은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-24T12:48:07+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4486127481&u_id=tg_1224_1230",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4486127481",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/926",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "·48%↓] 지리산수 무라벨 2L 24병 (아워홈 공식 스타배송·할인가)",
-   "price": 15500,
-   "list_price": 30000,
-   "discount_pct": 48,
-   "shipping": "공식 아워홈-스타배송·가격비교 끝 온라인 최저가 발견·할인가 15,500원(기존가 30,000원·100mL당 33원)·단일 구성(지리산수 무라벨 2L 24병·유라벨/무라벨 랜덤발송)·무료배송(1.5만원 이상 구매 시·15,500원 조건 충족)·스타배송 12/30(수) 도착보장(오늘 밤 10시 전 주문 시·강남구 역삼동 기준)·국내배송만 가능·평점 4.7(상품평 1,057개)·꼭멤버 5%·꼭현대카드 7% 추가 적립은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-24T12:47:53+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4635793719&u_id=tg_1224_1230",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4635793719",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/925",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·51%↓] 헤트라스 헤리티지 퍼퓸 디퓨저 600ml×3개 선물세트 (공식 헤트라스·G마켓 쿠폰 적용가)",
-   "price": 27810,
-   "list_price": 57000,
-   "discount_pct": 51,
-   "shipping": "공식 헤트라스·G마켓 최저가·쿠폰가 27,810원(기존가 57,000원·51%↓)·단일 구성(헤리티지 퍼퓸 디퓨저 600ml×3개 선물세트·향 선택·동일가)·무료배송 CJ택배(조건 없음)·12/28(월) 출발 예정·12/29(화)까지 도착 확률 93%·국내배송만 가능·평점 4.7(상품평 76개)·하나카드 최대 1,000원 결제할인가 26,810원·꼭멤버 5%·꼭현대카드 7% 추가 적립은 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-24T12:47:30+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4726220214&u_id=tg_1224_1230",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4726220214",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
    "id": "kkultem_note/391",
    "mall": "G마켓",
    "mall_slug": "gmarket",
@@ -313,6 +313,50 @@
     "reached": "link.auction.co.kr",
     "tracked": true,
     "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/359",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "미보부산어묵 연육 75% 사각어묵 800g x 3봉 (총 32g x 75장)",
+   "price": 15020,
+   "list_price": 30000,
+   "discount_pct": 50,
+   "shipping": "무료배송(12/16 이내 도착확률 82%)",
+   "free_shipping": true,
+   "posted_at": "2026-12-13T16:40:40+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2833910558",
+   "target": "https://www.lotteon.com/p/product/LO2833910558",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
+   }
+  },
+  {
+   "id": "kkultem_note/358",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "슈라모드 방한 슬리퍼 6종 균일 행사 (사이즈·색상 선택)",
+   "price": 8900,
+   "list_price": 17800,
+   "discount_pct": 50,
+   "shipping": "무료배송(12/16 이내 도착확률 88%)",
+   "free_shipping": true,
+   "posted_at": "2026-12-13T16:40:36+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2834593504",
+   "target": "https://www.lotteon.com/p/product/LO2834593504",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
    }
   }
  ]
