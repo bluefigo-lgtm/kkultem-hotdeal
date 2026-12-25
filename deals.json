@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:12:53+09:00",
+ "generated_at": "2026-12-25T10:39:52+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
@@ -7,6 +7,28 @@
  },
  "count": 17,
  "deals": [
+  {
+   "id": "kkultem_note/946",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "[반값·88%↓] 레이데이 마데 퓨어 리페어 아이크림 40ml 3개 세트 (롯데온 쇼핑특가·무료배송)",
+   "price": 8900,
+   "list_price": 75000,
+   "discount_pct": 88,
+   "shipping": "레이데이·롯데ON 쇼핑특가(단독할인)·정가 75,000원→8,900원(88%↓)·단일 구성(마데 퓨어 리페어 아이크림 40ml x 3개=1세트·Q&A 판매자 확인)·얼굴 전체에 바르는 주름크림·무료배송 우체국택배·12/30(수) 이내 도착확률 93%·평점 4.6(리뷰 265건·보습력 촉촉해요 67%·피부자극 자극없이 순해요 66%)·Q&A 5·판매자 (주)살라망카·유효기간 2028년 5월(판매자 답변)·삼성월렛 최대 8% 혜택은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-25T08:47:44+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2566235284&u_id=tg_1225_0830",
+   "target": "https://www.lotteon.com/p/product/LO2566235284",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
+   }
+  },
   {
    "id": "kkultem_note/943",
    "mall": "G마켓",
@@ -49,6 +71,28 @@
     "reached": "link.gmarket.co.kr",
     "tracked": true,
     "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/941",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "·42%↓] 부드럽고 촉촉한 생크림 스콘 10개 + 포션쨈 10개 증정 (집밥상점·롯데온 쇼핑특가)",
+   "price": 16820,
+   "list_price": 29500,
+   "discount_pct": 42,
+   "shipping": "집밥상점·롯데ON 쇼핑특가(단독할인)·정가 29,500원→16,820원(42%↓)·단일 구성(생크림 스콘 10개+포션쨈 10개 증정)·무료배송 CJ대한통운·12/31(목) 이내 도착확률 99%·평점 4.8(리뷰 116건·맛 만족도 맛있어요 87%)·월간구매 205·판매자 대전유성 주송미_집밥상점·삼성월렛 최대 8% 혜택은 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-24T20:44:47+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2697914928&u_id=tg_1224_2030",
+   "target": "https://www.lotteon.com/p/product/LO2697914928",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
    }
   },
   {
@@ -335,50 +379,6 @@
     "reached": "link.auction.co.kr",
     "tracked": true,
     "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/359",
-   "mall": "롯데온",
-   "mall_slug": "lotteon",
-   "title": "미보부산어묵 연육 75% 사각어묵 800g x 3봉 (총 32g x 75장)",
-   "price": 15020,
-   "list_price": 30000,
-   "discount_pct": 50,
-   "shipping": "무료배송(12/16 이내 도착확률 82%)",
-   "free_shipping": true,
-   "posted_at": "2026-12-13T16:40:40+09:00",
-   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2833910558",
-   "target": "https://www.lotteon.com/p/product/LO2833910558",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 302,
-    "reached": "www.lotteon.com",
-    "tracked": false,
-    "hops": 6
-   }
-  },
-  {
-   "id": "kkultem_note/358",
-   "mall": "롯데온",
-   "mall_slug": "lotteon",
-   "title": "슈라모드 방한 슬리퍼 6종 균일 행사 (사이즈·색상 선택)",
-   "price": 8900,
-   "list_price": 17800,
-   "discount_pct": 50,
-   "shipping": "무료배송(12/16 이내 도착확률 88%)",
-   "free_shipping": true,
-   "posted_at": "2026-12-13T16:40:36+09:00",
-   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2834593504",
-   "target": "https://www.lotteon.com/p/product/LO2834593504",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 302,
-    "reached": "www.lotteon.com",
-    "tracked": false,
-    "hops": 6
    }
   }
  ]
