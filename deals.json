@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:55:20+09:00",
+ "generated_at": "2026-12-28T09:51:05+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
@@ -7,6 +7,116 @@
  },
  "count": 15,
  "deals": [
+  {
+   "id": "kkultem_note/1095",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "·43%↓] 백설 멸치디포리 육수에는 1분링 200g(50알) x 2개 (공식 백설·30일 내 최저가·스타배송·G마켓 쿠폰 적용가·무료배송)",
+   "price": 15900,
+   "list_price": 28000,
+   "discount_pct": 43,
+   "shipping": "CJ제일제당-스타배송(공식 백설)·‘30일 내 가장 저렴한 가격’ 표시·28,000원→쿠폰가 15,900원(43%↓·어제부터 3,570원 저렴)·상품01 기준(멸치디포리 1분링 200g 50알 x 2개·상품02~09은 1분링 타입 29~30%)·스타배송 내일(화) 12/29 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·15,900원 조건 충족)·스타배송 매월 3회 무료반품·평점 4.8(상품평 989개)·상품문의 1·‘최대 1,908원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 상세설명 참조",
+   "free_shipping": true,
+   "posted_at": "2026-12-28T08:51:23+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3768641495&u_id=tg_1228_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=3768641495",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1094",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "·55%↓] (신선집중) 긴급확보 도드람한돈 1등급 등심꽃살 1KG (상품01 기준·배송비 2,500원 합산 실구매 14,400원=46%↓·할인가)",
+   "price": 11900,
+   "list_price": 26800,
+   "discount_pct": 55,
+   "shipping": "도드람한돈(신선식품 G마켓 베스트)·26,800원→할인가 11,900원(55%↓·상품01 등심꽃살 1KG 기준·상품02~20은 부위별 4~5% 다른 상품)·배송비 2,500원(30,000원 이상 구매 시 무료·한진택배·수령일 선택)·배송비 합산 실구매 14,400원=46.3%↓(일반 식품 40%↑ 기준 충족)·평점 4.6(상품평 11,436개)·상품문의 76·‘최대 1,428원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 상세설명 참조",
+   "free_shipping": false,
+   "posted_at": "2026-12-28T08:51:18+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2995990272&u_id=tg_1228_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=2995990272",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1093",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·56%↓] 나인웨스트 벨티드 기모 와이드 슬랙스 롱 팬츠 NIDDPT002 (30일 내 최저가·G마켓 쿠폰 적용가·무료배송)",
+   "price": 22280,
+   "list_price": 51800,
+   "discount_pct": 56,
+   "shipping": "나인웨스트(판매 dsninewest)·‘30일 내 가장 저렴한 가격’ 표시·51,800원→쿠폰가 22,280원(56%↓·가격인하 평소보다 4,640원 저렴)·색상·사이즈 선택 옵션·무료배송(롯데택배·금액 조건 없음)·배송 예측정보 미표기(판매자 배송)·평점 4.3(상품평 14개)·상품문의 7·‘20,720원 결제할인가’는 삼성카드 7% 결제 조건가라 미사용·‘최대 2,673원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 상세설명 참조",
+   "free_shipping": true,
+   "posted_at": "2026-12-28T08:51:13+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4885582436&u_id=tg_1228_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4885582436",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1092",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·77%↓] 10매) 베스트 여성 심리스 베이직 투톤 모달 팬티 1+1 (온라인 최저가·G마켓 쿠폰 적용가·무료배송)",
+   "price": 16430,
+   "list_price": 73000,
+   "discount_pct": 77,
+   "shipping": "★미즈넬★(언더웨어 G마켓 베스트·‘가격비교 끝 온라인 최저가 발견!’ 표시)·73,000원→쿠폰가 16,430원(77%↓)·상품01(10매 1+1) 기준·사이즈·색상 선택 옵션(상품02~43은 브라런닝·드로즈 등 다른 품목 8,930~27,680원)·오늘출발 오후 4시 전 주문 시·12/30(수)까지 도착확률 98%·무료배송(롯데택배·금액 조건 없음)·평점 4.6(상품평 226개)·상품문의 17·‘15,280원 결제할인가’는 삼성카드 7% 결제 조건가라 미사용·‘최대 1,971원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 중국",
+   "free_shipping": true,
+   "posted_at": "2026-12-28T08:51:08+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3718121395&u_id=tg_1228_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=3718121395",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1091",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·78%↓] 체이스컬트 공용 루즈핏 캐주얼 레터링 맨투맨 5컬러 (공식 체이스컬트·G마켓 쿠폰 적용가·무료배송)",
+   "price": 13940,
+   "list_price": 66300,
+   "discount_pct": 78,
+   "shipping": "체이스컬트(공식·판매 지에스지엠(주)·브랜드 캐주얼의류 G마켓 베스트)·66,300원→쿠폰가 13,940원(78%↓)·상품01 기준(상품02~100은 체이스컬트 다른 품목 10,440~55,940원 78%·연관상품100종 별도)·색상·사이즈 선택 옵션·내일 12/29(화) 출발 예정·12/30(수)까지 도착확률 99%·무료배송(로젠택배·금액 조건 없음)·평점 4.7(상품평 23개)·상품문의 0·‘1만 5,000원 이상 결제 시 최대 7% 결제할인’은 삼성카드 7% 결제 조건가라 미사용·‘최대 1,672원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 중국",
+   "free_shipping": true,
+   "posted_at": "2026-12-28T08:51:02+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4867769956&u_id=tg_1228_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4867769956",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
   {
    "id": "kkultem_note/1088",
    "mall": "G마켓",
@@ -130,116 +240,6 @@
    "posted_at": "2026-12-27T22:46:04+09:00",
    "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913766729&u_id=tg_1227_2230",
    "target": "https://item.gmarket.co.kr/Item?goodscode=4913766729",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1082",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·56%↓] BNX 래글런 배색 프린팅 양기모 긴팔 티셔츠 BY4TS004L0 (30일 내 최저가·G마켓 쿠폰 적용가·무료배송)",
-   "price": 14540,
-   "list_price": 33800,
-   "discount_pct": 56,
-   "shipping": "BNX(판매 DS패션·‘30일 내 가장 저렴한 가격이에요’ 표시·G마켓 베스트 브랜드 여성의류)·33,800원→쿠폰가 14,540원(56%↓·가격인하 평소보다 2,140원 저렴)·상품01 ‘래글런 배색 프린팅 양기모 긴팔 티셔츠 (BY4TS004L0)’ 기준(색상·사이즈 선택 옵션·연관상품 99종 별도)·무료배송(롯데택배·금액 조건 없음)·배송 예측정보 미표기(판매자 배송)·평점 4.4(상품평 14개)·상품문의 6·‘1만 5,000원 이상 결제 시 최대 7% 결제할인’은 삼성카드 조건가라 미사용·‘최대 1,744원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 상세설명 참조",
-   "free_shipping": true,
-   "posted_at": "2026-12-27T20:51:51+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4894968884&u_id=tg_1227_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4894968884",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1081",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·56%↓] 케바삭 고추마요 치킨 250g x 5개 (동원 공식·스타배송·G마켓 쿠폰 적용가·무료배송)",
-   "price": 17400,
-   "list_price": 39900,
-   "discount_pct": 56,
-   "shipping": "동원 공식(동원스타배송·스타배송·G마켓 베스트 생필품 쟁이기)·39,900원→쿠폰가 17,400원(56%↓·가격인하 평소보다 7,500원 저렴·수량 박스 ‘쿠폰적용’ 표시가 21,390원=39,900→21,390원 46.4%↓·헤드라인 ‘쿠폰받기’ 17,400원 대비 +22.9% 차이는 쿠폰 받기 적용 조건가 차이)·단일 구성 ‘고추마요 치킨 250g×5개’(별도 옵션 없음·수량만)·스타배송 내일(월) 12/28 도착보장(오늘 밤 10시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·17,400원 조건 충족)·스타배송 매월 3회 무료반품·평점 4.6(상품평 96개)·상품문의 15·‘16,190원 결제할인가’는 동원 7% 결제 조건가라 미사용·‘최대 2,088원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 상세설명 참조",
-   "free_shipping": true,
-   "posted_at": "2026-12-27T20:51:37+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4913386001&u_id=tg_1227_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4913386001",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1080",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·60%↓] 포켄스 뉴트리션 프로바이오틱스 3세트 강아지 유산균 (공식 포켄스·G마켓 최저가·G마켓 쿠폰 적용가·무료배송)",
-   "price": 36000,
-   "list_price": 90000,
-   "discount_pct": 60,
-   "shipping": "포켄스공식몰(‘G마켓 최저가!’ 표시·G마켓 베스트 취미/문구/펫)·90,000원→쿠폰가 36,000원(60%↓·가격인하 평소보다 1,430원 저렴)·단일 상품01 ‘뉴트리션 프로바이오틱스 3세트 잘 먹는 강아지 유산균’(수량 선택만·연관상품 15종 별도)·오늘출발(주말·공휴일로 12/28(월) 출발 예정)·12/29(화)까지 도착확률 99%·무료배송(CJ택배·금액 조건 없음)·평점 4.8(상품평 72개)·상품문의 3·‘최대 4,320원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 국산",
-   "free_shipping": true,
-   "posted_at": "2026-12-27T20:51:32+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3386761577&u_id=tg_1227_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=3386761577",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1079",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·63%↓] 스파오 리사이클 베이직 퍼플리스 집업 SPFZF4TC01 (공식 스파오·G마켓 쿠폰 적용가·무료배송)",
-   "price": 10890,
-   "list_price": 29900,
-   "discount_pct": 63,
-   "shipping": "글로벌SPA 스파오(‘가격비교 끝 온라인 최저가 발견!’ 표시·G마켓 베스트 브랜드 남성의류)·29,900원→쿠폰가 10,890원(63%↓)·상품01 ‘리사이클 베이직 퍼플리스 집업 (SPFZF4TC01 RE)_SPFZG11C01’ 기준(색상·사이즈 선택 옵션·연관상품 91종 별도)·12/29(화) 출발 예정·12/31(목)까지 도착확률 93%·무료배송(롯데택배·금액 조건 없음)·평점 4.5(상품평 206개)·상품문의 31·‘1만 5,000원 이상 결제 시 최대 7% 결제할인’은 삼성카드 조건가라 미사용·‘최대 1,306원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 중국",
-   "free_shipping": true,
-   "posted_at": "2026-12-27T20:51:12+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4728397416&u_id=tg_1227_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4728397416",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1078",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·69%↓] 탑텐 남성 알파카 블렌드 폴로넥 스웨터 MSF4ET1502 (공식 탑텐·G마켓 쿠폰 적용가·무료배송)",
-   "price": 18030,
-   "list_price": 59900,
-   "discount_pct": 69,
-   "shipping": "탑텐공식스토어(‘가격비교 끝 온라인 최저가 발견!’ 표시·G마켓 베스트 브랜드 남성의류)·59,900원→쿠폰가 18,030원(69%↓·가격인하 평소보다 5,530원 저렴)·상품01 기준(색상·사이즈 선택 옵션)·12/29(화) 출발 예정·12/30(수)까지 도착확률 93%·무료배송(한진택배·금액 조건 없음)·평점 4.6(상품평 79개)·상품문의 5·‘최대 2,163원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·원산지 상세설명 참조",
-   "free_shipping": true,
-   "posted_at": "2026-12-27T20:50:58+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4834903558&u_id=tg_1227_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4834903558",
    "source": "kkultem_note",
    "verify": {
     "ok": true,
