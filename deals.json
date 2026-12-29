@@ -1,12 +1,254 @@
 {
- "generated_at": "2026-12-29T03:55:38+09:00",
+ "generated_at": "2026-12-29T11:16:53+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 3,
+ "count": 17,
  "deals": [
+  {
+   "id": "kkultem_note/1152",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·51%↓] 동아제약 부드러운 어린이칫솔 조르단 STEP 1단계 10개 (스타배송·G마켓 쿠폰 적용가·무료배송)",
+   "price": 17310,
+   "list_price": 35900,
+   "discount_pct": 51,
+   "shipping": "동아제약(조르단·유아동 G마켓 베스트)·35,900원→쿠폰가 17,310원(51%↓·쿠폰받기 버튼 별도·가격인하! 오늘 8,060원 저렴)·상품01 STEP 1단계 10개 기준(STEP 2·3단계 10개 등 다른 구성 옵션 별도·동일 51% 17,310원)·스타배송 내일 12/30(수) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·17,310원 조건 충족)·국내배송만·평점 4.8(상품평 152개)·상품문의 4·‘최대 2,076원 적립’은 꼭멤버 5%·꼭현대카드 7% 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T10:56:21+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2353526259&u_id=tg_1229_1030",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=2353526259",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1151",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·56%↓] 오버핏 백로고 티셔츠 6컬러 (아웃도어프로덕츠·G마켓 쿠폰 적용가·무료배송)",
+   "price": 16800,
+   "list_price": 39000,
+   "discount_pct": 56,
+   "shipping": "아웃도어프로덕츠(브랜드 캐주얼의류)·39,000원→쿠폰가 16,800원(56%↓·쿠폰받기 버튼 별도)·색상 6종·사이즈 선택 옵션·내일 12/30(수) 출발 예정·1/2(토)까지 도착 확률 99%(12/31 71%)·무료배송(CJ택배·금액 조건 없음)·국내배송만·원산지 중국·평점 4.6(상품평 9개)·상품문의 0·‘최대 2,016원 적립’은 꼭멤버 5% 840원·꼭현대카드 7% 1,176원 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T10:56:16+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4748405746&u_id=tg_1229_1030",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4748405746",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1150",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·60%↓] 크린랩 크린롤백 30cm×40cm(대) 500매 1+1+사은품 총 1000매 (본사직영·G마켓 쿠폰 적용가·무료배송)",
+   "price": 23560,
+   "list_price": 60400,
+   "discount_pct": 60,
+   "shipping": "공식 크린랩(크린랩_본사직영몰·30일 내 가장 저렴한 가격 표시)·60,400원→쿠폰가 23,560원(60%↓·쿠폰받기 버튼 별도·가격인하! 어제부터 1,130원 저렴)·상품01 크린롤백 500매 1+1(총 1000매) 기준(상품02~39는 지퍼백·크린장갑·호일 등 다른 제품 26~68%)·수량 선택만(옵션 없음)·내일 12/30(수) 출발 예정·12/31(목)까지 도착 확률 94%·무료배송(롯데택배·금액 조건 없음)·국내배송만·원산지 상세설명 참조·평점 4.6(상품평 101개)·상품문의 0·최대구매수량 한 번에 6개·‘최대 2,827원 적립’은 꼭멤버 5% 1,178원·꼭현대카드 7% 1,649원 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T10:56:10+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1888300412&u_id=tg_1229_1030",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=1888300412",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1149",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·60%↓] 프로클린 클렌징 티슈 200매 세트 (공식 토니모리·G마켓 쿠폰 적용가·무료배송)",
+   "price": 12640,
+   "list_price": 31600,
+   "discount_pct": 60,
+   "shipping": "공식 토니모리(TONYMOLY 본사공식·‘가격비교 끝 온라인 최저가 발견!’ 표시)·31,600원→쿠폰가 12,640원(60%↓·쿠폰받기 버튼 별도·가격인하! 오늘 580원 저렴)·상품01 200매 세트 기준(상품02~20은 다른 제품)·수량 선택만(옵션 없음)·오늘출발 오후 1시 전 주문 시·내일 12/30(수)까지 도착 확률 95%·무료배송(롯데택배·금액 조건 없음)·해외배송 가능·원산지 국산·평점 4.5(상품평 214개)·상품문의 3·‘최대 1,516원 적립’은 꼭멤버 5%·꼭현대카드 7% 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T10:56:05+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2588276357&u_id=tg_1229_1030",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=2588276357",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1148",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·75%↓] 고운풋패드 발뒤꿈치 보습 각질케어 실리콘 양말 5켤레 세트",
+   "price": 7930,
+   "list_price": 33000,
+   "discount_pct": 75,
+   "shipping": "할인바이할인(가방/잡화 G마켓 베스트·‘가격비교 끝 온라인 최저가 발견!’ 표시)·33,000원→쿠폰가 7,930원(75%↓·쿠폰받기 버튼 별도·가격인하! 어제부터 5,390원 저렴)·상품01 5켤레 세트 기준(상품02~17은 우산·넥워머·양말 등 다른 제품 19~20%)·색상 선택 옵션(2종)·내일 12/30(수) 출발 예정·12/31(목)까지 도착 확률 81%(1/2 99%)·무료배송(롯데택배·금액 조건 없음)·국내배송만·원산지 상세설명 참조·평점 4.6(상품평 63개)·상품문의 8·‘최대 951원 적립’은 꼭멤버 5% 396원·꼭현대카드 7% 555원 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T10:55:50+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4660570936&u_id=tg_1229_1030",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4660570936",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1147",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "·43%↓] 락토핏코어 60포 3통 (All New 리뉴얼·보장균수 40억CFU·공식 종근당건강·스타배송·G마켓 쿠폰 적용가·무료배송)",
+   "price": 35900,
+   "list_price": 63900,
+   "discount_pct": 43,
+   "shipping": "공식 락토핏(종근당건강스타배송·생필품 쟁이기>건강/영양제 G마켓 베스트)·63,900원→쿠폰가 35,900원(43%↓·총 180포·1포당 약 199원·쿠폰받기 버튼 별도·가격인하! 어제부터 더 저렴해졌어요)·상품01 60포 3통 기준(상품02~19는 락토핏 골드·키즈·위케어 등 다른 제품 13,500~105,000원)·수량 선택만(옵션 없음)·스타배송 내일 12/30(수) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·35,900원 조건 충족)·해외배송 가능·평점 4.7(상품평 2,939개)·상품문의 26·‘32,310원 결제할인가’는 신한·국민·삼성·현대카드 10% 결제 조건가라 미사용·‘최대 4,308원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T08:50:48+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1690879172&u_id=tg_1229_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=1690879172",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1146",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "·47%↓] 오리온 닥터유 면역수 530ml 40병 (공식 닥터유·스타배송·할인가·무료배송)",
+   "price": 15900,
+   "list_price": 30000,
+   "discount_pct": 47,
+   "shipping": "공식 닥터유(오리온용암수스타배송·생필품 쟁이기>음료/생수 G마켓 베스트·‘가격비교 끝 온라인 최저가 발견!’ 표시)·30,000원→할인가 15,900원(47%↓·100mL당 75원)·상품01 40병 기준(상품02 60병 26,400원·상품03 20병 9,000원+배송비 3,000원·상품04 80병 34,800원)·수량 선택만(옵션 없음)·스타배송 12/31(목) 도착보장(오늘 밤 10시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·15,900원 조건 충족)·국내배송만·평점 4.6(상품평 244개)·상품문의 8·‘최대 1,908원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T08:50:43+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3503434963&u_id=tg_1229_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=3503434963",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1145",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·48%↓] 코카콜라 350ml 24캔 1박스 (캔당 862원·공식 코카콜라·스타배송·G마켓 쿠폰 적용가·무료배송)",
+   "price": 20690,
+   "list_price": 39990,
+   "discount_pct": 48,
+   "shipping": "공식 코카콜라(코카콜라-스타배송·생필품 쟁이기>음료/생수 G마켓 베스트·‘가격비교 끝 온라인 최저가 발견!’ 표시)·39,990원→쿠폰가 20,690원(48%↓·100mL당 247원·쿠폰받기 버튼 별도·가격인하! 어제부터 2,820원 저렴)·상품01 기준(상품02~05는 코카콜라제로 레몬·코크제로 등 다른 제품 19,130~21,620원)·수량 선택만(옵션 없음)·스타배송 내일 12/30(수) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·20,690원 조건 충족)·국내배송만·평점 4.8(상품평 3,553개)·상품문의 44·‘18,830원 결제할인가’는 8대 카드사 9% 결제 조건가라 미사용·‘최대 2,482원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T08:50:26+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4222392886&u_id=tg_1229_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4222392886",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1144",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·52%↓] (1+1) 불스원 냄새제로 항균 활성탄 자동차 에어컨필터 (차종별 선택·공식 불스원·스타배송·G마켓 쿠폰 적용가·무료배송)",
+   "price": 18000,
+   "list_price": 37800,
+   "discount_pct": 52,
+   "shipping": "공식 불스원(불스원스타배송·자동차용품 G마켓 베스트·‘가격비교 끝 온라인 최저가 발견!’ 표시)·37,800원→쿠폰가 18,000원(52%↓·쿠폰받기 버튼 별도·가격인하! 어제부터 1,630원 저렴)·상품01 (1+1) 기준·장착유형 옵션(차종별 냄새제로필터 1~30호 선택·동일가·12호/15호 품절·상품02~42는 불스원샷·와이퍼 등 다른 상품 9,900~89,200원)·스타배송 내일 12/30(수) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·18,000원 조건 충족)·국내배송만·평점 4.7(상품평 2,688개)·상품문의 121·‘16,200원 결제할인가’는 신한·국민·삼성·현대카드 10% 결제 조건가라 미사용·‘최대 2,160원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T08:50:20+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2513056210&u_id=tg_1229_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=2513056210",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1143",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·56%↓] 탱커스 데일리 브이넥 베이직 긴팔 니트 TX4KP037L0 (공식 탱커스·G마켓 쿠폰 적용가·무료배송)",
+   "price": 10240,
+   "list_price": 23800,
+   "discount_pct": 56,
+   "shipping": "탱커스(DS패션·브랜드 여성의류 G마켓 베스트·‘가격비교 끝 온라인 최저가 발견!’ 표시)·23,800원→쿠폰가 10,240원(56%↓·쿠폰받기 버튼 별도·가격인하! 평소보다 1,330원 저렴)·상품01 기준(상품02~98은 나인식스뉴욕·GGPX·미니멈에브리데이 등 다른 품목 8,520~79,900원·연관상품 98종 별도)·색상·사이즈 선택 옵션·무료배송(롯데택배·금액 조건 없음)·국내배송만·원산지 상세설명 참조·평점 4.3(상품평 49개)·상품문의 8·‘1만 5,000원 이상 결제 시 최대 7% 결제할인’은 삼성카드 7% 결제 조건가라 미사용·‘최대 1,228원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T08:50:05+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4625032621&u_id=tg_1229_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4625032621",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1140",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·56%↓] 빈티지 레트로 패턴 라운드넥 니트 (WIDDNT001·위시드·G마켓 쿠폰 적용가·무료배송)",
+   "price": 12820,
+   "list_price": 29800,
+   "discount_pct": 56,
+   "shipping": "29,800원→쿠폰가 12,820원(56%↓·쿠폰받기 버튼 별도·위시드(wished)·DS패션·브랜드 여성의류 G마켓 베스트·30일 내 가장 저렴한 가격·가격인하! 평소보다 2,090원 저렴해졌어요·평점 4.0(상품평 4개)·상품문의 1·옵션 색상/사이즈 선택·상품01 기준·무료배송 롯데택배(조건 없음)·국내배송만·원산지 상세설명 참조·‘21,520원 결제할인가’는 삼성카드 7% 조건가라 미사용·‘최대 1,538원 적립’은 꼭멤버 5%·꼭현대카드 7% 추가 적립 조건가라 미사용·연관상품 98종(별도 상품번호)·옵션 선택 전 별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-28T22:53:19+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4862244369&u_id=tg_1228_2230",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4862244369",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
   {
    "id": "kkultem_note/1138",
    "mall": "롯데온",
@@ -71,6 +313,72 @@
     "reached": "www.lotteon.com",
     "tracked": false,
     "hops": 6
+   }
+  },
+  {
+   "id": "kkultem_note/391",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "오리온 꼬북칩 얼얼한 샹궈맛 102g x 5개",
+   "price": 4900,
+   "list_price": 15900,
+   "discount_pct": 69,
+   "shipping": "무료배송(1.5만원 이상 구매 시) · 스타배송 내일(12/15) 도착보장",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T10:41:10+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4922365898",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4922365898",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/390",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "일리윤 아토로션 50ml + 수딩젤 30ml",
+   "price": 3000,
+   "list_price": 15000,
+   "discount_pct": 80,
+   "shipping": "무료배송(1.5만원 이상 구매 시) · 스타배송 내일(12/15) 도착보장",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T10:41:07+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4933517937",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4933517937",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/365",
+   "mall": "옥션",
+   "mall_slug": "auction",
+   "title": "다우니 탈취파워 섬유유연제 목련과 베리 1L 4개",
+   "price": 26400,
+   "list_price": 37900,
+   "discount_pct": 30,
+   "shipping": "무료배송(1.5만원 이상)·스타배송 내일(12/14) 도착보장",
+   "free_shipping": true,
+   "posted_at": "2026-12-13T18:40:02+09:00",
+   "url": "https://lase.kr/click.php?m=auction&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3Fitemno%3DB856368054",
+   "target": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B856368054",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.auction.co.kr",
+    "tracked": true,
+    "hops": 2
    }
   }
  ]
