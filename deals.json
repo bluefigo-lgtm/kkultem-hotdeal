@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T18:55:38+09:00",
+ "generated_at": "2026-12-30T02:50:03+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 16,
+ "count": 17,
  "deals": [
   {
    "id": "kkultem_note/1168",
@@ -203,6 +203,28 @@
     "reached": "link.gmarket.co.kr",
     "tracked": true,
     "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1158",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "[반값·55%↓] 집밥상점 국내산 웅추닭 보양식 냉장 삼계탕 1kg×3 (총 3kg·HACCP·롯데온·무료배송)",
+   "price": 25980,
+   "list_price": 58160,
+   "discount_pct": 55,
+   "shipping": "전북전주 김문구_집밥상점·58,160원→25,980원(55%↓·100g당 866원·총 3,000g·1kg×3팩)·냉장보관·HACCP 인증·원산지 한국·내일ON다 10:30 마감 12/31(목) 도착예정·무료배송(금액 조건 없음)·평점 4.7(리뷰 77건·탭 표시 75건)·맛 만족도 ‘맛있어요’ 89%·유통기한 ‘넉넉해요’ 74%·재구매의사 80%·Q&A 3·‘삼성월렛 최대 8%’·‘L.POINT 최대 12P’는 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-29T12:45:28+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2712607253&u_id=tg_1229_1230",
+   "target": "https://www.lotteon.com/p/product/LO2712607253",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
    }
   },
   {
