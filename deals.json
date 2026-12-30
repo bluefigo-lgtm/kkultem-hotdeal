@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:41:58+09:00",
+ "generated_at": "2026-12-31T04:18:39+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
@@ -7,6 +7,28 @@
  },
  "count": 18,
  "deals": [
+  {
+   "id": "kkultem_note/1203",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·60%↓] 브리엘 버블클렌저 300ml x 3종(기본/누들형)+바스슬라임 480ml 1종 (공식 브리엘·상품평 16개·무료배송)",
+   "price": 18500,
+   "list_price": 47400,
+   "discount_pct": 60,
+   "shipping": "판매자스타배송 1/5(화) 도착보장(강남구 역삼동 기준)·무료배송·스타배송 매월 3회 무료반품·국내배송만",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T20:45:14+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4727342688&u_id=tg_1230_2030",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4727342688",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
   {
    "id": "kkultem_note/1202",
    "mall": "G마켓",
@@ -218,28 +240,6 @@
    "posted_at": "2026-12-30T14:49:40+09:00",
    "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1758044117&u_id=tg_1230_1430",
    "target": "https://item.gmarket.co.kr/Item?goodscode=1758044117",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1190",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·50%↓] 리르 다이아몬드 오각 아이브로우 2+2 총4개 (공식·G마켓 쿠폰 적용가·무료배송)",
-   "price": 7390,
-   "list_price": 15000,
-   "discount_pct": 50,
-   "shipping": "무료배송(CJ택배·금액 조건 없음)·오늘출발 마감으로 내일출발 예정·1/4(월)까지 도착 확률 98%·국내배송만·원산지 상세설명 참조",
-   "free_shipping": true,
-   "posted_at": "2026-12-30T14:49:26+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2064137886&u_id=tg_1230_1430",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=2064137886",
    "source": "kkultem_note",
    "verify": {
     "ok": true,
