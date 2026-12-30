@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T08:20:57+09:00",
+ "generated_at": "2026-12-30T12:42:08+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
@@ -7,6 +7,182 @@
  },
  "count": 17,
  "deals": [
+  {
+   "id": "kkultem_note/1179",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "푸르젠 포차 생면 사누끼우동 10인분세트(면10개+소스10개)",
+   "price": 9610,
+   "list_price": 9900,
+   "discount_pct": 2,
+   "shipping": "무료배송 기타택배·내일 12/31(목) 출발 예정·1/2(토)까지 도착 확률 99%(1/4·1/5 99%)·최대구매수량 한 번에 999개·국내배송만·‘G마켓 최저가! 상품이에요’ 표시·평점 4.5(상품평 217개)·상품문의 5·할인가 9,610원(기존가 9,900원·2%)·수량 박스 ‘쿠폰적용’ 표시가 9,610원으로 헤드라인과 동일(box_price null)·단일상품(수량 선택만·옵션 없음)·판매자 롯데아이몰",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T11:59:53+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3259008751&u_id=tg_1230_1145",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=3259008751",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1178",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "대한떡볶이 230g X 5팩 / 국내산 무가 들어가서 진짜 맛있습니다.",
+   "price": 9890,
+   "list_price": 10410,
+   "discount_pct": 4,
+   "shipping": "무료배송 롯데택배·1/4(월) 출발 예정·1/5(화)까지 도착 확률 99%·국내배송만·평점 4.6(상품평 151개)·상품문의 0·쿠폰가 9,890원(판매가 10,410원·[누구나] SUPER 마트&라이프 5% 쿠폰 520원)·수량 박스 ‘쿠폰적용’ 표시 없음(box_price null)·단일상품(발송일 선택만·옵션 없음)·판매자 옥이네.",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T11:59:14+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3978617260&u_id=tg_1230_1145",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=3978617260",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1177",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "또또떡볶이 6세트 (밀떡200g x 6팩+떡볶이소스 x 6봉) 즉석 간편 떡볶이",
+   "price": 9640,
+   "list_price": 10700,
+   "discount_pct": 9,
+   "shipping": "무료배송 CJ택배·1/5(화) 출발 예정·1/6(수)까지 도착 확률 99%·국내배송만·‘가격비교 끝 온라인 최저가 발견!’ 표시·평점 4.5(상품평 81개)·상품문의 11·2개 이상 사면 개당 500원 할인·쿠폰가 9,640원(판매가 10,700원·마트 5% 깜짝쿠폰 530원 + [누구나] SUPER 마트&라이프 5% 쿠폰 530원)·수량 박스 ‘쿠폰적용’ 표시가 10,700원(헤드라인 9,640원 대비 +11.0% 괴리·‘쿠폰받기’ 적용 시 9,640원·box_price 10700)·단일상품(수량 선택만·옵션 없음)·판매자 순수본가",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T11:59:09+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4607125421&u_id=tg_1230_1145",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4607125421",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1176",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·55%↓] 마인드브릿지 공식 레이온 나일론 혼방 롱 터틀넥 니트 (브랜드 남성의류 G마켓 베스트·G마켓 쿠폰 적용가·무료배송)",
+   "price": 26910,
+   "list_price": 59900,
+   "discount_pct": 55,
+   "shipping": "무료배송(CJ택배·금액 조건 없음)",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T10:53:21+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4572257828&u_id=tg_1230_1030",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4572257828",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1174",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "·42%↓] [집밥상점] 경상도맛집 한돈 뼈없는 살코기 감자탕 600g 3팩 (무보까국밥·롯데온·무료배송)",
+   "price": 16060,
+   "list_price": 28160,
+   "discount_pct": 42,
+   "shipping": "집밥상점(경북구미·비에이치에이지 주식회사·롯데ON 쇼핑특가·‘2026년을 떠나보내기 전 마지막 4일간의 혜택’)·28,160원→16,060원(42%↓·첫구매 혜택가·쿠폰받기)·600g×3팩 총 1.8kg·무료배송(CJ대한통운·금액 조건 없음)·1/4(월) 도착확률 91%·평점 4.5(리뷰 114건)·월간구매 18·맛 만족도 76%·유통기한 71%·재구매의사 72%·Q&A 3·‘삼성월렛 최대 8%’·‘L.POINT 2%’는 카드 결제 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T09:06:30+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2704193993&u_id=tg_1230_0830",
+   "target": "https://www.lotteon.com/p/product/LO2704193993",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
+   }
+  },
+  {
+   "id": "kkultem_note/1173",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·55%↓] 경남제약 레모나산 비타민C 70포_카카오프렌즈 (경남제약·스타배송·G마켓 최저가·G마켓 쿠폰 적용가·무료배송)",
+   "price": 10900,
+   "list_price": 24500,
+   "discount_pct": 55,
+   "shipping": "경남제약(스타배송·생필품 쟁이기>건강/영양제 G마켓 베스트·‘G마켓 최저가!’ 표시)·24,500원→쿠폰가 10,900원(55%↓·1정당 156원·쿠폰받기 버튼 별도·가격인하! 오늘 660원 저렴해졌어요)·2g×70포·수량 박스 ‘쿠폰적용’ 표시가 13,350원(45.5%↓)·스타배송 내일 12/31(목) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)·무료배송(1.5만원 이상 구매 시·10,900원은 배송비 3,000원 시 실구매 13,900원=43.3%↓)·해외배송 가능·평점 4.8(상품평 996개)·상품문의 22·‘최대 1,308원 적립’은 꼭멤버 5% 545원·꼭현대카드 7% 763원 조건가라 미사용",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T09:05:53+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4763626461&u_id=tg_1230_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4763626461",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1172",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·77%↓] 5매+5매 밀라노 드로즈 남자팬티 내맘대로 골라담아 할인특가 (★미즈넬★·온라인 최저가·G마켓 쿠폰 적용가·무료배송)",
+   "price": 20930,
+   "list_price": 93000,
+   "discount_pct": 77,
+   "shipping": "★미즈넬★(언더웨어 G마켓 베스트·‘가격비교 끝 온라인 최저가 발견!’ 표시)·93,000원→쿠폰가 20,930원(77%↓·쿠폰받기 버튼 별도·가격인하! 평소보다 더 저렴해졌어요)·5매+5매 총 10매 기준·색상·사이즈 선택 옵션·오늘출발 오후 4시 전 주문 시·내일 12/31(목)까지 도착 확률 85%(1/2 99%·1/4 99%)·무료배송(롯데택배·금액 조건 없음)·국내배송만·원산지 중국·평점 4.6(상품평 317개)·상품문의 11·‘19,470원 결제할인가’는 삼성카드 7% 결제 조건가라 미사용·‘최대 2,511원 적립’은 꼭멤버 5% 1,046원·꼭현대카드 7% 1,465원 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T09:05:48+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3082570814&u_id=tg_1230_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=3082570814",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1171",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "[반값·78%↓] 아디다스 BOS 여성 클라이마웜 런닝형 브라탑 4컬러 택일 (폰드그룹·G마켓 쿠폰 적용가·무료배송)",
+   "price": 17180,
+   "list_price": 81700,
+   "discount_pct": 78,
+   "shipping": "아디다스(폰드그룹주식회사·언더웨어 G마켓 베스트)·81,700원→쿠폰가 17,180원(78%↓·쿠폰받기 버튼 별도)·상품01 기준(상품02~98은 푸마·아디다스 다른 언더웨어·웜웨어 별도 상품 9,620~87,500원)·색상·사이즈 선택 옵션(4컬러 택일)·내일 12/31(목) 출발 예정·1/2(토)까지 도착 확률 96%(1/4 99%·1/5 99%)·무료배송(CJ택배·금액 조건 없음)·해외배송 가능·원산지 베트남·평점 4.5(상품평 27개)·상품문의 1·‘15,980원 결제할인가’는 삼성카드 7% 결제 조건가라 미사용·‘최대 2,061원 적립’은 꼭멤버 5% 859원·꼭현대카드 7% 1,202원 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "free_shipping": true,
+   "posted_at": "2026-12-30T09:05:42+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4880109437&u_id=tg_1230_0830",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4880109437",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.gmarket.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
   {
    "id": "kkultem_note/1168",
    "mall": "G마켓",
@@ -96,128 +272,18 @@
    }
   },
   {
-   "id": "kkultem_note/1164",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·83%↓] 포근온 소프트 피치 긴팔 파자마 남여 커플 잠옷 (공식 어나더디·G마켓 쿠폰 적용가·무료배송)",
-   "price": 16500,
-   "list_price": 101730,
-   "discount_pct": 83,
-   "shipping": "공식 어나더디(판매 어나더디)·101,730원→16,500원(83%↓·쿠폰받기 버튼 별도·가격인하! 오늘 4,310원 저렴해졌어요)·상품01 기준(상품02~81은 다른 파자마·홈웨어 모음)·색상·사이즈 선택 옵션·오늘출발 오후 3시 전 주문 시·내일 12/30(수)까지 도착 확률 94%(12/31 99%·1/2 99%)·무료배송(CJ택배·금액 조건 없음)·해외배송 가능·원산지 상세설명 참조·평점 4.8(상품평 31개)·상품문의 4·‘최대 1,980원 적립’은 꼭멤버 5% 825원·꼭현대카드 7% 1,155원 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T14:40:41+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4862359928&u_id=tg_1229_1430",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4862359928",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1163",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "가야G워터 생수 무라벨 500mL 40병",
-   "price": 8550,
-   "list_price": 9700,
-   "discount_pct": 12,
-   "shipping": "무료배송 천일택배(조건 없음)·내일 12/30(수) 출발 예정·1/2(토)까지 도착 확률 91%(12/31 62%, 1/4 96%)·국내배송만·평점 4.5(상품평 630개)·상품문의 58·100mL당 43원·쿠폰가 8,550원(판매가 9,700원·마트 5% 깜짝쿠폰 480원 + [누구나] SUPER 마트&라이프 7% 쿠폰 670원)·수량 박스 ‘쿠폰적용’ 표시 없음(box_price null)·옵션 7종 중 상품01 일치(가야G워터 생수 무라벨 500mL 40병·8,550원 / 상품02~07은 가야G워터 2L 12병·2L 24병·2L 30병·500ml 100병 등)·공식 웅진·판매자 웅진푸드·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T13:42:47+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1750717913&u_id=tg_1229_1330",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=1750717913",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1162",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "스파클생수 500ml 40병 (도착보장/무라벨생수)",
-   "price": 7040,
-   "list_price": 8000,
-   "discount_pct": 12,
-   "shipping": "무료배송 직접배송(조건 없음)·내일 12/30(수) 출발 예정·최대구매수량 3일당 5개(구매가능 5개)·국내배송만·평점 4.8(상품평 8,245개)·상품문의 189·‘가격비교 끝 온라인 최저가 발견!’ 표시·100mL당 36원·쿠폰가 7,040원(판매가 8,000원·마트 5% 깜짝쿠폰 400원 + [누구나] SUPER 마트&라이프 7% 쿠폰 560원)·수량 박스 ‘쿠폰적용’ 표시 없음(box_price null)·옵션 21종 중 상품01 일치(스파클생수 500ml 40병 (도착보장/무라벨생수)·7,040원 / 상품02~21은 2L 규격·쌀밥·18.9L 등 다른 상품)·공식 스파클·판매자 스파클Mart·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T13:42:42+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1726927997&u_id=tg_1229_1330",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=1726927997",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1161",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "G7 베트남 블랙커피 퓨어블랙 라이트 0.9g x 110개입",
-   "price": 9050,
-   "list_price": 10900,
-   "discount_pct": 17,
-   "shipping": "무료배송 한진택배(조건 없음)·내일 12/30(수) 출발 예정·12/31(목)까지 도착 확률 96%(1/2 99%, 1/4 99%)·최대구매수량 60일당 5개(구매가능 5개)·국내배송만·평점 4.5(상품평 996개)·상품문의 28·‘가격비교 끝 온라인 최저가 발견!’ 표시·가격인하! 평소보다 840원 저렴해졌어요·쿠폰가 9,050원(판매가 10,900원·[누구나] SUPER 마트&라이프 10% 쿠폰 1,090원 + [누구나] SUPER 마트&라이프 7% 쿠폰 760원)·수량 박스 ‘쿠폰적용’ 표시 없음(box_price null)·옵션 11종 중 상품01 일치(베트남 블랙커피 퓨어블랙 라이트 0.9g x 110개입·9,050원 / 상품02~11은 160개입·200개입·믹스커피 등 다른 규격)·옵션은 발송일 선택·판매자 꿈비공식스토어·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T13:42:36+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4187449088&u_id=tg_1229_1330",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4187449088",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1159",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·50%↓] 벨리에르 니트 볼륨 극세사 이불 겸 담요 대형사이즈 (9900원 균일가·오코텍스/KC인증·무료배송)",
-   "price": 9900,
-   "list_price": 19900,
-   "discount_pct": 50,
-   "shipping": "공식 벨리에르(G마켓 슈퍼딜)·19,900원→9,900원(50%↓·9900원 균일가)·상품01 기준(상품02~15는 벨리에르 다른 차렵이불·패드·베개 등 별도 상품)·색상·사이즈 선택 옵션·내일 12/30(수) 출발 예정·12/31(목)까지 도착 확률 99%·무료배송(롯데택배·금액 조건 없음)·2개 이상 구매 시 개당 500원 할인·국내배송만·원산지 중국·평점 4.5(상품평 1,085개)·상품문의 5·‘최대 1,188원 적립’은 꼭멤버 5% 495원·꼭현대카드 7% 693원 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T12:46:38+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3565585223&u_id=tg_1229_1230",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=3565585223",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1158",
+   "id": "kkultem_note/1160",
    "mall": "롯데온",
    "mall_slug": "lotteon",
-   "title": "[반값·55%↓] 집밥상점 국내산 웅추닭 보양식 냉장 삼계탕 1kg×3 (총 3kg·HACCP·롯데온·무료배송)",
-   "price": 25980,
-   "list_price": 58160,
-   "discount_pct": 55,
-   "shipping": "전북전주 김문구_집밥상점·58,160원→25,980원(55%↓·100g당 866원·총 3,000g·1kg×3팩)·냉장보관·HACCP 인증·원산지 한국·내일ON다 10:30 마감 12/31(목) 도착예정·무료배송(금액 조건 없음)·평점 4.7(리뷰 77건·탭 표시 75건)·맛 만족도 ‘맛있어요’ 89%·유통기한 ‘넉넉해요’ 74%·재구매의사 80%·Q&A 3·‘삼성월렛 최대 8%’·‘L.POINT 최대 12P’는 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
+   "title": "·40%↓] 대구 막창 2종 (초벌 훈제막창·양념불막창 400g·HACCP·온누리7%혜택·롯데온·무료배송)",
+   "price": 21900,
+   "list_price": 36500,
+   "discount_pct": 40,
+   "shipping": "경북청송 윤인경_집밥상점(농업회사법인 라이플로우 주식회사)·[온누리7%혜택]·36,500원→21,900원(40%↓·쿠폰받기 시 혜택가 20,810원)·냉동보관 400g·HACCP 인증·파우치·옵션 선택(양념 불막창 400g·초벌 훈제막창 400g 등)·내일ON다 13:30까지 주문 시 내일 도착·무료배송(금액 조건 없음)·온누리상품권 결제 가능(한 가지 상품만 결제 시 적용)·평점 4.7(리뷰 73건)·맛 만족도 ‘맛있어요’ 91%·유통기한 ‘넉넉해요’ 78%·재구매의사 87%·Q&A 0·‘삼성월렛 최대 8%’·‘L.POINT 최대 10P’는 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
    "free_shipping": true,
-   "posted_at": "2026-12-29T12:45:28+09:00",
-   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2712607253&u_id=tg_1229_1230",
-   "target": "https://www.lotteon.com/p/product/LO2712607253",
+   "posted_at": "2026-12-29T12:46:43+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2751132514&u_id=tg_1229_1230",
+   "target": "https://www.lotteon.com/p/product/LO2751132514",
    "source": "kkultem_note",
    "verify": {
     "ok": true,
@@ -225,94 +291,6 @@
     "reached": "www.lotteon.com",
     "tracked": false,
     "hops": 6
-   }
-  },
-  {
-   "id": "kkultem_note/1157",
-   "mall": "롯데온",
-   "mall_slug": "lotteon",
-   "title": "[반값·83%↓] 란센 뿌리볼륨 고데기 BPL07 (정수리 볼륨 헤어스타일러·딜크릿·롯데온·무료배송)",
-   "price": 9900,
-   "list_price": 59000,
-   "discount_pct": 83,
-   "shipping": "판매 (주)빅픽처코퍼레이션·롯데ON 딜크릿 비밀특가·59,000원→9,900원(83%↓)·1일 동안 최대 100개 구매 가능·1/4(월) 이내 도착확률 96%·무료배송(금액 조건 없음)·평점 4.7(리뷰 3건)·Q&A 0·원산지 중국·‘삼성월렛 최대 8%’·‘L.POINT 최대 4P’는 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T12:45:23+09:00",
-   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2833211402&u_id=tg_1229_1230",
-   "target": "https://www.lotteon.com/p/product/LO2833211402",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 302,
-    "reached": "www.lotteon.com",
-    "tracked": false,
-    "hops": 6
-   }
-  },
-  {
-   "id": "kkultem_note/1156",
-   "mall": "롯데온",
-   "mall_slug": "lotteon",
-   "title": "[반값·91%↓] 몬세라트 남성 폴리스 기모 반집업 (차콜·블랙·네이비 3컬러·딜크릿·롯데온·무료배송)",
-   "price": 13900,
-   "list_price": 159000,
-   "discount_pct": 91,
-   "shipping": "몬세라트(주식회사 뉴브랜드·롯데ON 딜크릿 비밀특가)·159,000원→13,900원(91%↓)·색상 선택(차콜·블랙·네이비)·사이즈 선택(리뷰 옵션 100 기준)·1/2(토) 이내 도착확률 92%·무료배송(CJ대한통운·금액 조건 없음)·평점 5.0(리뷰 3건)·월간구매 17·Q&A 0·‘삼성월렛 최대 8%’는 카드 결제 조건가라 미사용·별도 수량 박스 ‘쿠폰적용’ 표시 없음·box_price null",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T12:45:18+09:00",
-   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2814712004&u_id=tg_1229_1230",
-   "target": "https://www.lotteon.com/p/product/LO2814712004",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 302,
-    "reached": "www.lotteon.com",
-    "tracked": false,
-    "hops": 6
-   }
-  },
-  {
-   "id": "kkultem_note/1155",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "참도깨비 누들 마법 떡볶이 3봉 + 떡볶이소스 3봉",
-   "price": 9950,
-   "list_price": 11300,
-   "discount_pct": 11,
-   "shipping": "무료배송 판매자스타배송·내일(수) 12/30 도착보장(오후 6시 전 주문 시·강남구 역삼동 기준)·도서산간 배송 불가·스타배송 매월 3회 무료반품·국내배송만·평점 4.7(상품평 478개)·상품문의 1·가격인하! 평소보다 150원 저렴해졌어요·쿠폰가 9,950원(판매가 11,300원·마트 5% 깜짝쿠폰 560원 + [누구나] SUPER 마트&라이프 7% 쿠폰 790원)·단일상품(수량 선택만·옵션 없음)·판매자 참도깨비_스타배송",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T12:03:50+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2133775398&u_id=tg_1229_1145",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=2133775398",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1154",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "옥이네 쫄볶이 420g 1팩+1팩 (총 840g·밀떡+어묵+쫄면+액상소스)",
-   "price": 7130,
-   "list_price": 7660,
-   "discount_pct": 6,
-   "shipping": "무료배송 롯데택배·내일 12/30(수) 출발 예정·12/31(목)까지 도착 확률 94%(1/2 99%)·국내배송만·원산지 충북 청주시·‘30일 내 가장 저렴한 가격’ 표시·가격인하! 평소보다 260원 저렴해졌어요·평점 4.5(상품평 72개)·상품문의 5·쿠폰가 7,130원(판매가 7,660원·[누구나] SUPER 마트&라이프 7% 쿠폰 530원)·단일상품(발송일 선택만·옵션 없음)·판매자 옥이네.",
-   "free_shipping": true,
-   "posted_at": "2026-12-29T12:03:26+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3293466404&u_id=tg_1229_1145",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=3293466404",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
    }
   },
   {
@@ -379,6 +357,28 @@
     "reached": "link.auction.co.kr",
     "tracked": true,
     "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/359",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "미보부산어묵 연육 75% 사각어묵 800g x 3봉 (총 32g x 75장)",
+   "price": 15020,
+   "list_price": 30000,
+   "discount_pct": 50,
+   "shipping": "무료배송(12/16 이내 도착확률 82%)",
+   "free_shipping": true,
+   "posted_at": "2026-12-13T16:40:40+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2833910558",
+   "target": "https://www.lotteon.com/p/product/LO2833910558",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
    }
   }
  ]
