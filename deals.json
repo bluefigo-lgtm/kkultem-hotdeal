@@ -1,12 +1,56 @@
 {
- "generated_at": "2026-12-31T04:18:39+09:00",
+ "generated_at": "2026-12-31T09:37:18+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 18,
+ "count": 19,
  "deals": [
+  {
+   "id": "kkultem_note/1208",
+   "mall": "옥션",
+   "mall_slug": "auction",
+   "title": "[반값·54%↓] 15켤레세트 베이직스텝 2중쿠션 도톰 족적 양말 FREE 230~270 (발목/중목/장목 선택·상품평 2,154개·무료배송)",
+   "price": 11310,
+   "list_price": 25000,
+   "discount_pct": 54,
+   "shipping": "1/4(월) 출발 예정·1/6(수)까지 도착 확률 96%(1/5 76%·1/7 99%)·무료배송 롯데택배·국내배송만",
+   "free_shipping": true,
+   "posted_at": "2026-12-31T08:57:32+09:00",
+   "url": "https://lase.kr/click.php?m=auction&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF234352816&u_id=tg_1231_0830",
+   "target": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F234352816",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.auction.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/1207",
+   "mall": "옥션",
+   "mall_slug": "auction",
+   "title": "[반값·55%↓] 1+1 윈터허그 소프트 니트 털 덧신 수면 슬리퍼 실내화 방한 덧신 양말 미끄럼방지 (7차재입고·5컬러·상품평 1,228개·무료배송)",
+   "price": 8010,
+   "list_price": 18000,
+   "discount_pct": 55,
+   "shipping": "1/4(월) 출발 예정·1/7(목) 도착 확률 70%(1/5 45%·1/6 63%)·무료배송 롯데택배·국내배송만",
+   "free_shipping": true,
+   "posted_at": "2026-12-31T08:55:50+09:00",
+   "url": "https://lase.kr/click.php?m=auction&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF396154809&u_id=tg_1231_0830",
+   "target": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F396154809",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "reached": "link.auction.co.kr",
+    "tracked": true,
+    "hops": 2
+   }
+  },
   {
    "id": "kkultem_note/1203",
    "mall": "G마켓",
@@ -250,47 +294,25 @@
    }
   },
   {
-   "id": "kkultem_note/1185",
-   "mall": "옥션",
-   "mall_slug": "auction",
-   "title": "·40%↓] 비비고 왕교자 1.05kg 2개 + 김치왕교자 1.05kg 1개 (CJ제일제당 공식·스타배송·무료배송)",
-   "price": 23900,
-   "list_price": 40000,
-   "discount_pct": 40,
-   "shipping": "무료배송(1.5만원 이상 구매 시·23,900원 충족)·스타배송 내일 12/31(목) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)",
+   "id": "kkultem_note/1189",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "[반값·52%↓] 종근당건강 프로메가 알티지 오메가3 비타민D 18박스 (총18개월분·오늘 단 하루·롯데온·무료배송)",
+   "price": 109880,
+   "list_price": 229000,
+   "discount_pct": 52,
+   "shipping": "무료배송·1/4(월) 도착 확률 98%·오늘 단 하루! 라스트찬스·첫구매 혜택가 109,880원",
    "free_shipping": true,
-   "posted_at": "2026-12-30T12:52:38+09:00",
-   "url": "https://lase.kr/click.php?m=auction&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DF468461036&u_id=tg_1230_1230",
-   "target": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F468461036",
+   "posted_at": "2026-12-30T14:49:21+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2568442104&u_id=tg_1230_1430",
+   "target": "https://www.lotteon.com/p/product/LO2568442104",
    "source": "kkultem_note",
    "verify": {
     "ok": true,
-    "status": 200,
-    "reached": "link.auction.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1184",
-   "mall": "옥션",
-   "mall_slug": "auction",
-   "title": "·42%↓] 농심 신라면 10입 + 너구리 5입 + 짜파게티 5입 총 20봉 (농심 공식·스타배송·무료배송)",
-   "price": 15880,
-   "list_price": 27390,
-   "discount_pct": 42,
-   "shipping": "무료배송(1.5만원 이상 구매 시·15,880원 충족)·스타배송 내일 12/31(목) 도착보장(오늘 밤 12시 전 주문 시·강남구 역삼동 기준)",
-   "free_shipping": true,
-   "posted_at": "2026-12-30T12:52:33+09:00",
-   "url": "https://lase.kr/click.php?m=auction&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DE278467869&u_id=tg_1230_1230",
-   "target": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=E278467869",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.auction.co.kr",
-    "tracked": true,
-    "hops": 2
+    "status": 302,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 6
    }
   },
   {
