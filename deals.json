@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T11:40:52+09:00",
+ "generated_at": "2027-01-01T19:56:58+09:00",
  "publisher_code": "A100711080",
  "channels": {
   "kkultem_note": "https://t.me/kkultem_note",
   "jirum": "https://t.me/s/jirum"
  },
- "count": 14,
+ "count": 16,
  "deals": [
   {
    "id": "kkultem_note/1229",
@@ -22,187 +22,8 @@
    "target": "https://item.gmarket.co.kr/Item?goodscode=4889180621",
    "source": "kkultem_note",
    "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1228",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·75%↓] 폴햄 여성 플리스 와이드 팬츠_PHF4PT2009 (공식 폴햄·G마켓 쿠폰 적용가·상품평 476개·무료배송)",
-   "price": 9680,
-   "list_price": 39900,
-   "discount_pct": 75,
-   "shipping": "공식 폴햄(POLHAM_공식스토어)·온라인 최저가 발견·'쿠폰받기' 적용가·수량 박스 '쿠폰적용' 표시가 12,900원(헤드라인 대비 +33.3% 괴리·12,900원 기준 67.7%↓·box_price 12900)",
-   "free_shipping": false,
-   "posted_at": "2026-12-31T20:45:17+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4843350535&u_id=tg_1231_2030",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4843350535",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1227",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "[반값·51%↓] 카이스트 박사 100%유기농 강력흡수 이너시아 생리대 세트 (강력흡수 생리대 2개+롱라이너 2개·공식 이너시아·상품평 41개·무료배송)",
-   "price": 27530,
-   "list_price": 56200,
-   "discount_pct": 51,
-   "shipping": "1/4(월) 출발 예정·1/5(화)까지 도착 확률 92%(1/6 99%·1/7 99%)·무료배송 한진택배·국내배송만·원산지 상세설명 참조",
-   "free_shipping": true,
-   "posted_at": "2026-12-31T18:47:37+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4778330330&u_id=tg_1231_1830",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4778330330",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1218",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "하이드로 더치커피 콜드브루 원두 30ml 10+10+7팩 외",
-   "price": 8700,
-   "list_price": null,
-   "discount_pct": null,
-   "shipping": "무료배송 CJ택배(조건 없음)·오늘출발 1/4(월) 출발 예정·1/5(화)까지 도착 확률 99%·국내배송만·‘G마켓 최저가! 상품이에요’ 표시·평점 4.8(상품평 125개)·상품문의 1·판매가 8,700원 단일가(기존가·할인율 미표시)·수량 박스 ‘쿠폰적용’ 표시가 8,700원으로 헤드라인과 동일(box_price null)·옵션 9종 중 상품01(1.우간다10+10+7팩) 선택 시 8,700원 일치(상품02 세하도10+10+5팩·상품03 블랜딩10+10+5팩·상품04 시다모10+10+5팩·상품05 수프리모10+10+5팩·상품06 과테말라10+10+5팩·상품07 예가체프10+10+5팩·상품08 케냐AA10+10+5팩·상품09 셀프박스만_1개)·판매자 굿셀goodsell·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-31T13:43:30+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1895316401&u_id=tg_1231_1330",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=1895316401",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1217",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "풀무원 생수 2L x 12병 먹는샘물",
-   "price": 6840,
-   "list_price": 7600,
-   "discount_pct": 10,
-   "shipping": "무료배송 천일택배(조건 없음)·1/4(월) 출발 예정·1/6(수)까지 도착 확률 92%(1/5 65%, 1/7 97%)·국내배송만·‘가격비교 끝 온라인 최저가 발견!’ 표시·평점 4.5(상품평 1,257개)·상품문의 119·100mL당 29원·쿠폰가 6,840원(판매가 7,600원·마트 5% 깜짝쿠폰 380원 + [누구나] SUPER 마트&라이프 5% 쿠폰 380원·기존가 7,600원·10%)·수량 박스 ‘쿠폰적용’ 표시가 7,600원(헤드라인 6,840원 대비 +11.1% 괴리·‘쿠폰받기’ 적용 시 6,840원·box_price 7600)·단일상품(옵션 없음·2L×12병)·판매자 생활의답·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-31T13:43:25+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4517033125&u_id=tg_1231_1330",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4517033125",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1216",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "남양 프렌치카페 카페믹스 50T",
-   "price": 8150,
-   "list_price": 10180,
-   "discount_pct": 19,
-   "shipping": "무료배송 롯데택배(조건 없음)·1/4(월) 출발 예정·1/5(화)까지 도착 확률 93%(1/6 99%, 1/7 99%)·국내배송만·‘G마켓 최저가! 상품이에요’ 표시·평점 4.6(상품평 45개)·상품문의 5·10g당 150원·쿠폰가 8,150원(판매가 10,180원·[12월] 셀러허브 20% 할인 2,030원·기존가 10,180원·19%)·수량 박스 ‘쿠폰적용’ 표시가 10,180원(헤드라인 8,150원 대비 +24.9% 괴리·‘쿠폰받기’ 적용 시 8,150원·box_price 10180)·단일상품(옵션 없음·50T)·판매자 셀러허브샵·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-31T13:43:20+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3598403340&u_id=tg_1231_1330",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=3598403340",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1213",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "(현대Hmall) 1+1 대복 버섯뚝배기불고기 400g + 400g팩",
-   "price": 9810,
-   "list_price": 10900,
-   "discount_pct": 10,
-   "shipping": "무료배송 직접배송(조건 없음·도서산간 지역 배송 불가·상세 안내 제주도 추가배송비 3,000원, 도서지역 5,000원)·1/4(월) 출발 예정·국내배송만·원산지 오스트레일리아 등·‘30일 내 가장 저렴한 가격이에요’·‘가격인하! 평소보다 7,560원 저렴해졌어요’ 표시·평점 4.4(상품평 17개)·상품문의 0·쿠폰가 9,810원(판매가 10,900원·온라인몰 10% 할인 1,090원·기존가 10,900원·10%)·수량 박스 ‘쿠폰적용’ 표시가 10,900원(헤드라인 9,810원 대비 +11.1% 괴리·‘쿠폰받기’ 적용 시 9,810원·box_price 10900)·단일상품(옵션 없음·400g×2팩)·판매자 현대Hmall·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-31T11:56:54+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3698691118&u_id=tg_1231_1145",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=3698691118",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1212",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "유가네 햄야채볶음밥 250g x 5팩",
-   "price": 9640,
-   "list_price": 11000,
-   "discount_pct": 12,
-   "shipping": "무료배송 기타택배(조건 없음·제주 추가배송비 3,000원, 도서산간 7,000원·최대구매수량 1일당 20개)·1/4(월) 출발 예정·1/6(수)까지 도착 확률 99%(1/5 50%, 1/7 99%)·국내배송만·‘G마켓 최저가! 상품이에요’ 표시·평점 없음(상품평 0개)·상품문의 0·쿠폰가 9,640원(판매가 11,000원·판매자할인 640원 + [12월] 신세계몰 7% 할인쿠폰 720원·기존가 11,000원·12%)·수량 박스 ‘쿠폰적용’ 표시가 10,360원(헤드라인 9,640원 대비 +7.5% 괴리·‘쿠폰받기’ 적용 시 9,640원·box_price 10360)·단일상품(옵션 없음·250g×5팩)·판매자 신세계몰·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-31T11:56:48+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3765383436&u_id=tg_1231_1145",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=3765383436",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
-   }
-  },
-  {
-   "id": "kkultem_note/1211",
-   "mall": "G마켓",
-   "mall_slug": "gmarket",
-   "title": "옥구촌 국내산 소선지해장국 630g x 2팩",
-   "price": 9610,
-   "list_price": 11300,
-   "discount_pct": 14,
-   "shipping": "무료배송 CJ택배(조건 없음)·1/4(월) 출발 예정·1/5(화)까지 도착 확률 99%·국내배송만·원산지 상세설명 참조·평점 4.0(상품평 14개)·상품문의 5·쿠폰가 9,610원(판매가 11,300원·[누구나] SUPER 마트&라이프 10% 쿠폰 1,130원 + [누구나] SUPER 마트&라이프 5% 쿠폰 560원·기존가 11,300원·14%)·수량 박스 ‘쿠폰적용’ 표시가 11,300원(헤드라인 9,610원 대비 +17.6% 괴리·‘쿠폰받기’ 적용 시 9,610원·box_price 11300)·단일상품(옵션 없음·630g×2팩)·판매자 미식미풍·꼭멤버 5%·꼭현대카드 7% 추가 적립은 카드 조건가라 미사용",
-   "free_shipping": true,
-   "posted_at": "2026-12-31T11:56:43+09:00",
-   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4729576016&u_id=tg_1231_1145",
-   "target": "https://item.gmarket.co.kr/Item?goodscode=4729576016",
-   "source": "kkultem_note",
-   "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
+    "ok": false,
+    "reason": "error:URLError"
    }
   },
   {
@@ -220,11 +41,8 @@
    "target": "https://item.gmarket.co.kr/Item?goodscode=2655875316",
    "source": "kkultem_note",
    "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
+    "ok": false,
+    "reason": "error:URLError"
    }
   },
   {
@@ -242,11 +60,160 @@
    "target": "https://item.gmarket.co.kr/Item?goodscode=4281638720",
    "source": "kkultem_note",
    "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/409",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "테크 베이킹소다+구연산 액체세제 일반·드럼 겸용 1.8L 4개",
+   "price": 16900,
+   "list_price": 33500,
+   "discount_pct": 49,
+   "shipping": "무료배송(스타배송 12/15 도착보장)",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T14:37:50+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4315415482",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4315415482",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/408",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "2080 오리지날 칫솔 탄력모·미세모 5+5입 3세트 (총 30개)",
+   "price": 9700,
+   "list_price": 27100,
+   "discount_pct": 64,
+   "shipping": "무료배송(스타배송 12/15 도착보장)",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T14:37:46+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1772247575",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=1772247575",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/407",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "(신선집중) 육류도가 한돈 삼겹살 500g+목살 500g (총 1KG)",
+   "price": 17910,
+   "list_price": 65700,
+   "discount_pct": 72,
+   "shipping": "무료배송(로젠택배)",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T14:37:42+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4145864187",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4145864187",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/406",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "올반 찰핫도그 80g 30봉",
+   "price": 20460,
+   "list_price": 32000,
+   "discount_pct": 36,
+   "shipping": "무료배송 · 스타배송 내일(12/15) 도착보장",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T12:35:28+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2237053510",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=2237053510",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/405",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "미쟝센 퍼펙트 매직 스트레이트 세럼 80ml 2개",
+   "price": 24560,
+   "list_price": 39600,
+   "discount_pct": 37,
+   "shipping": "무료배송 · 스타배송 내일(12/15) 도착보장",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T12:35:24+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4373348317",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4373348317",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/403",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "해태제과 크리스마스 어드벤트 캘린더 (산타모자+전구 포함·G마켓 쿠폰 적용가)",
+   "price": 17850,
+   "list_price": 35000,
+   "discount_pct": 49,
+   "shipping": "무료배송 · 스타배송 내일(12/15) 도착보장",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T12:35:17+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907096180",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4907096180",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/402",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "백설 콩기름 900ml 4개",
+   "price": 9900,
+   "list_price": 20000,
+   "discount_pct": 50,
+   "shipping": "무료배송(1.5만원 이상 구매 시) · 스타배송 내일(12/15) 도착보장",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T12:35:13+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4834740675",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4834740675",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/400",
+   "mall": "G마켓",
+   "mall_slug": "gmarket",
+   "title": "디유 밀폐 냉동밥 보관 용기 내열유리 420ml 화이트 6P",
+   "price": 12410,
+   "list_price": 53700,
+   "discount_pct": 76,
+   "shipping": "무료배송 · 12/17 도착 99%",
+   "free_shipping": true,
+   "posted_at": "2026-12-14T12:35:06+09:00",
+   "url": "https://lase.kr/click.php?m=gmarket&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4765249425",
+   "target": "https://item.gmarket.co.kr/Item?goodscode=4765249425",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "reason": "error:URLError"
    }
   },
   {
@@ -264,11 +231,8 @@
    "target": "https://item.gmarket.co.kr/Item?goodscode=4922365898",
    "source": "kkultem_note",
    "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
+    "ok": false,
+    "reason": "error:URLError"
    }
   },
   {
@@ -286,11 +250,8 @@
    "target": "https://item.gmarket.co.kr/Item?goodscode=4933517937",
    "source": "kkultem_note",
    "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.gmarket.co.kr",
-    "tracked": true,
-    "hops": 2
+    "ok": false,
+    "reason": "error:URLError"
    }
   },
   {
@@ -308,10 +269,51 @@
    "target": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=B856368054",
    "source": "kkultem_note",
    "verify": {
-    "ok": true,
-    "status": 200,
-    "reached": "link.auction.co.kr",
-    "tracked": true,
+    "ok": false,
+    "reason": "error:URLError"
+   }
+  },
+  {
+   "id": "kkultem_note/359",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "미보부산어묵 연육 75% 사각어묵 800g x 3봉 (총 32g x 75장)",
+   "price": 15020,
+   "list_price": 30000,
+   "discount_pct": 50,
+   "shipping": "무료배송(12/16 이내 도착확률 82%)",
+   "free_shipping": true,
+   "posted_at": "2026-12-13T16:40:40+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2833910558",
+   "target": "https://www.lotteon.com/p/product/LO2833910558",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "status": 403,
+    "reached": "www.lotteon.com",
+    "tracked": false,
+    "hops": 2
+   }
+  },
+  {
+   "id": "kkultem_note/358",
+   "mall": "롯데온",
+   "mall_slug": "lotteon",
+   "title": "슈라모드 방한 슬리퍼 6종 균일 행사 (사이즈·색상 선택)",
+   "price": 8900,
+   "list_price": 17800,
+   "discount_pct": 50,
+   "shipping": "무료배송(12/16 이내 도착확률 88%)",
+   "free_shipping": true,
+   "posted_at": "2026-12-13T16:40:36+09:00",
+   "url": "https://lase.kr/click.php?m=lotteon&a=A100711080&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2834593504",
+   "target": "https://www.lotteon.com/p/product/LO2834593504",
+   "source": "kkultem_note",
+   "verify": {
+    "ok": false,
+    "status": 403,
+    "reached": "www.lotteon.com",
+    "tracked": false,
     "hops": 2
    }
   }
