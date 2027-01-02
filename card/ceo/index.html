@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#15803D">
+<title>김경일 대표 · FLINSTACK</title>
+<meta name="description" content="FLINSTACK 김경일 대표 디지털 명함 — AI를 도구가 아닌, 팀으로 운영합니다.">
+<meta property="og:title" content="김경일 대표 · FLINSTACK">
+<meta property="og:description" content="AI를 도구가 아닌, 팀으로 운영합니다.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 248 220'%3E%3Cpolygon fill='%2315803D' points='80.9,10.0 232.9,10.0 197.5,58.1 45.5,58.1'/%3E%3Cpolygon fill='%2314171A' points='50.5,80.9 202.5,80.9 167.1,129.1 15.1,129.1'/%3E%3Cpolygon fill='%2314171A' points='15.1,151.9 126.5,151.9 91.1,200.0 15.1,200.0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --primary:#15803D;
+  --primary-dark:#116532;
+  --ink:#14171A;
+  --accent:#D97706;
+  --accent-text:#B45309;
+  --surface:#F4F5F6;
+  --white:#FFFFFF;
+  --muted:#6B7280;
+  --line:#E5E7EB;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  min-height:100vh;
+  min-height:100dvh;
+  display:grid;
+  place-items:center;
+  padding:24px 16px calc(24px + env(safe-area-inset-bottom));
+  background:var(--surface);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  color-scheme:light;
+}
+.card{
+  width:100%;
+  max-width:400px;
+  background:var(--white);
+  border:1px solid rgba(20,23,26,.06);
+  border-radius:22px;
+  padding:26px 22px 20px;
+  box-shadow:0 1px 2px rgba(20,23,26,.04),0 14px 36px rgba(20,23,26,.08);
+}
+
+/* Brand */
+.brand{display:flex;align-items:center;gap:10px;}
+.brand .mark{display:block;height:34px;width:auto;flex:0 0 auto;}
+.brand .wordmark{
+  font-size:18px;font-weight:800;letter-spacing:.16em;line-height:1;color:var(--ink);
+}
+.tagline{margin:14px 0 0;word-break:keep-all;}
+.tagline.ko{font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.45;color:var(--ink);}
+.tagline.en{margin-top:3px;font-size:12px;letter-spacing:.01em;line-height:1.45;color:var(--muted);}
+
+/* 90% primary + 10% accent divider */
+.bar{
+  display:flex;height:4px;margin:16px 0 18px;border-radius:999px;overflow:hidden;background:var(--surface);
+}
+.bar .g{flex:0 0 90%;background:var(--primary);}
+.bar .o{flex:1 1 10%;background:var(--accent);}
+
+/* Identity */
+.who h1{
+  margin:0;display:flex;align-items:baseline;gap:8px;
+  font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.2;color:var(--ink);
+}
+.who .role{font-size:16px;font-weight:700;letter-spacing:0;color:var(--primary);}
+.who .latin{
+  margin:5px 0 0;font-size:11.5px;font-weight:600;letter-spacing:.14em;line-height:1.4;color:var(--muted);
+}
+
+/* Actions */
+.actions{display:grid;gap:10px;margin-top:18px;}
+.btn{
+  display:flex;align-items:center;gap:12px;
+  min-height:56px;padding:10px 14px;
+  border:1px solid var(--line);border-radius:14px;
+  background:var(--white);color:var(--ink);text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .15s ease,transform .08s ease,box-shadow .15s ease;
+}
+.btn:hover{background:var(--surface);}
+.btn:active{transform:scale(.985);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn .ico{
+  display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:10px;
+  background:var(--surface);color:var(--primary);
+}
+.btn .ico svg{display:block;width:20px;height:20px;}
+.btn .txt{display:flex;flex-direction:column;gap:1px;flex:1 1 auto;min-width:0;}
+.btn .main{font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.35;color:inherit;}
+.btn .sub{font-size:13px;line-height:1.4;color:var(--muted);overflow-wrap:anywhere;}
+.btn .note{margin-top:1px;font-size:11.5px;font-weight:600;letter-spacing:-.01em;line-height:1.4;color:var(--accent-text);}
+.btn .chev{display:grid;place-items:center;flex:0 0 auto;color:#9CA3AF;}
+.btn .chev svg{display:block;width:18px;height:18px;}
+
+.btn-primary{
+  background:var(--primary);border-color:var(--primary);color:var(--white);
+  box-shadow:0 4px 14px rgba(21,128,61,.22);
+}
+.btn-primary:hover{background:var(--primary-dark);border-color:var(--primary-dark);}
+.btn-primary .ico{background:rgba(255,255,255,.16);color:var(--white);}
+.btn-primary .sub{color:rgba(255,255,255,.86);}
+.btn-primary .chev{color:rgba(255,255,255,.82);}
+
+/* Footer */
+.foot{
+  margin:16px 0 0;text-align:center;font-size:11.5px;line-height:1.65;color:var(--muted);
+  word-break:keep-all;
+}
+
+@media (prefers-reduced-motion:reduce){
+  .btn{transition:none;}
+  .btn:active{transform:none;}
+}
+@media (min-width:440px){
+  .card{padding:30px 26px 22px;}
+}
+</style>
+</head>
+<body>
+<main class="card" aria-label="FLINSTACK 김경일 대표 디지털 명함">
+
+  <header class="brand">
+    <svg class="mark" viewBox="0 0 248 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FLINSTACK 로고">
+      <polygon fill="#15803D" points="80.9,10.0 232.9,10.0 197.5,58.1 45.5,58.1"/>
+      <polygon fill="#14171A" points="50.5,80.9 202.5,80.9 167.1,129.1 15.1,129.1"/>
+      <polygon fill="#14171A" points="15.1,151.9 126.5,151.9 91.1,200.0 15.1,200.0"/>
+    </svg>
+    <span class="wordmark">FLINSTACK</span>
+  </header>
+
+  <p class="tagline ko">AI를 도구가 아닌, 팀으로 운영합니다.</p>
+  <p class="tagline en">We run AI as a team, not a tool.</p>
+
+  <div class="bar" role="presentation" aria-hidden="true"><span class="g"></span><span class="o"></span></div>
+
+  <section class="who">
+    <h1>김경일 <span class="role">대표</span></h1>
+    <p class="latin">KIM KYUNG IL · CEO</p>
+  </section>
+
+  <nav class="actions" aria-label="연락 및 연락처 저장">
+
+    <a class="btn btn-primary" href="tel:+821066378210" aria-label="전화 연결 010-6637-8210">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="main">전화 연결</span>
+        <span class="sub">010-6637-8210</span>
+      </span>
+      <span class="chev" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </span>
+    </a>
+
+    <a class="btn" href="mailto:flinstack@gmail.com" aria-label="이메일 보내기 flinstack@gmail.com">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+      </span>
+      <span class="txt">
+        <span class="main">이메일 보내기</span>
+        <span class="sub">flinstack@gmail.com</span>
+      </span>
+      <span class="chev" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </span>
+    </a>
+
+    <a class="btn" href="https://flinstack.pages.dev" target="_blank" rel="noopener" aria-label="홈페이지 flinstack.pages.dev — 임시 테스트, 1월 4일 공식 오픈">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="main">홈페이지</span>
+        <span class="sub">flinstack.pages.dev</span>
+        <span class="note">(임시 테스트 · 1/4 공식 오픈)</span>
+      </span>
+      <span class="chev" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </span>
+    </a>
+
+    <a class="btn" href="./kim-kyung-il.vcf" download="kim-kyung-il.vcf" type="text/vcard" aria-label="연락처 저장, kim-kyung-il.vcf 파일 내려받기">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </span>
+      <span class="txt">
+        <span class="main">연락처 저장 (.vcf)</span>
+        <span class="sub">kim-kyung-il.vcf</span>
+      </span>
+      <span class="chev" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </span>
+    </a>
+
+  </nav>
+
+  <p class="foot">FLINSTACK · 임시 QR 스캔 테스트 페이지 (정식 주소: flinstack.pages.dev/card/ceo)</p>
+
+</main>
+</body>
+</html>

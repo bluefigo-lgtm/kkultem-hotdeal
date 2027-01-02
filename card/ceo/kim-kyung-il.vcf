@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:김;경일;;;
+FN:김경일 대표 (FLINSTACK)
+ORG:FLINSTACK
+TITLE:대표 / CEO
+TEL;TYPE=CELL,VOICE:+821066378210
+EMAIL;TYPE=WORK:flinstack@gmail.com
+URL:https://flinstack.pages.dev
+NOTE:AI를 도구가 아닌, 팀으로 운영합니다. (We run AI as a team, not a tool.)
+END:VCARD
