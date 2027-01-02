@@ -1,0 +1,93 @@
+[
+ {
+  "slug": "ceo",
+  "url": "https://flinstack.pages.dev/card/ceo",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 2
+ },
+ {
+  "slug": "atlas",
+  "url": "https://flinstack.pages.dev/card/atlas",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 2
+ },
+ {
+  "slug": "theo",
+  "url": "https://flinstack.pages.dev/card/theo",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 7
+ },
+ {
+  "slug": "jian",
+  "url": "https://flinstack.pages.dev/card/jian",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 2
+ },
+ {
+  "slug": "claire",
+  "url": "https://flinstack.pages.dev/card/claire",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 6
+ },
+ {
+  "slug": "leo",
+  "url": "https://flinstack.pages.dev/card/leo",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 2
+ },
+ {
+  "slug": "nora",
+  "url": "https://flinstack.pages.dev/card/nora",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 2
+ },
+ {
+  "slug": "juno",
+  "url": "https://flinstack.pages.dev/card/juno",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 6
+ },
+ {
+  "slug": "muse",
+  "url": "https://flinstack.pages.dev/card/muse",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 3
+ },
+ {
+  "slug": "liam",
+  "url": "https://flinstack.pages.dev/card/liam",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 2
+ },
+ {
+  "slug": "julian",
+  "url": "https://flinstack.pages.dev/card/julian",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 6
+ },
+ {
+  "slug": "kenji",
+  "url": "https://flinstack.pages.dev/card/kenji",
+  "qr_version": 3,
+  "ecc": "M",
+  "mask": 3
+ },
+ {
+  "slug": "kimyeongil",
+  "url": "https://flinstack.pages.dev/card/kimyeongil",
+  "qr_version": 4,
+  "ecc": "M",
+  "mask": 3
+ }
+]

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Flinstack | 플린스택</title>
+<meta name="description" content="플린스택은 사람 대표와 AI 에이전트 팀이 함께 일하는 회사입니다. 소규모 기업의 AI 도입·운영, 자동화, 브랜드, 다국어 콘텐츠, 글로벌 B2B 리서치, 해외 진출 사전검수를 돕습니다.">
+<link rel="icon" href="assets/ci/FLINSTACK_CI_v2_OFFICIAL_LOCKED.svg" type="image/svg+xml">
+<style>
+:root{--brand:#15803D;--accent:#D97706;--ink:#14171A;--muted:#5C6670;--line:#E3E6E8;--bg:#FFFFFF;--soft:#F7F8F7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:-.4px;text-decoration:none}
+.logo svg{width:34px;height:30px;display:block}
+.logo span{color:var(--brand)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{padding:6px 10px;color:var(--muted);text-decoration:none;font-size:14px;white-space:nowrap;border-radius:999px}
+nav a:hover{color:var(--brand)}
+nav a.cta{border:1.5px solid var(--accent);color:var(--accent);font-weight:700}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+h1{font-size:clamp(30px,5.2vw,54px);line-height:1.25;letter-spacing:-1px;margin:10px 0 16px;word-break:keep-all;text-wrap:balance}
+h1 em{font-style:normal;color:var(--brand)}
+h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.5px;margin:6px 0 24px}
+.lead{font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:720px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-block;padding:11px 20px;border:1.5px solid var(--brand);border-radius:999px;color:var(--brand);text-decoration:none;font-weight:700;font-size:15px}
+.btn.amber{border-color:var(--accent);color:var(--accent)}
+.btn:hover{background:var(--soft)}
+.grid{display:grid;gap:16px}
+.biz{grid-template-columns:repeat(3,1fr)}
+.card{border:1.5px solid var(--line);border-radius:14px;padding:22px;background:#fff}
+.biz .card{border-color:var(--brand)}
+.biz .card.main{border-color:var(--accent);border-width:2px;grid-column:span 1}
+.biz .card.main .eyebrow{color:var(--accent)}
+.tag{display:inline-block;margin-left:6px;font-size:11px;padding:0 8px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);letter-spacing:.5px}
+.card h3{margin:6px 0 8px;font-size:18px;letter-spacing:-.3px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.greet{border-left:3px solid var(--accent);padding:4px 0 4px 18px;max-width:760px}
+.greet p{margin:0 0 10px}
+.greet .sign{color:var(--muted);font-size:14px}
+.members{grid-template-columns:repeat(5,1fr)}
+.member{text-align:center;padding:18px 12px;text-decoration:none;display:block}
+.member:hover{border-color:var(--brand)}
+.avatar{width:76px;height:76px;margin:0 auto 10px;border:2px solid var(--line);border-radius:50%;overflow:hidden;display:grid;place-items:center}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.avatar.initial{border:2px solid var(--brand);color:var(--brand);font-weight:800;font-size:22px;letter-spacing:.5px;background:#fff}
+.avatar.initial.amber{border-color:var(--accent);color:var(--accent)}
+.member b{display:block;font-size:16px;color:var(--ink)}
+.member .role{font-size:13px;color:var(--muted);display:block;line-height:1.45}
+.ai{display:inline-block;margin-top:6px;font-size:11px;padding:1px 8px;border:1px solid var(--brand);border-radius:999px;color:var(--brand)}
+.human{display:inline-block;margin-top:6px;font-size:11px;padding:1px 8px;border:1px solid var(--accent);border-radius:999px;color:var(--accent)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.split .card{border-color:var(--accent)}
+.contact a{color:var(--brand);font-weight:700}
+footer{padding:36px 0;color:var(--muted);font-size:13px}
+@media (max-width:960px){.biz{grid-template-columns:repeat(2,1fr)}.members{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){
+  section{padding:52px 0}
+  header .wrap{height:56px}
+  nav a:not(.cta){display:none}
+  .biz,.split{grid-template-columns:1fr}
+  .members{grid-template-columns:repeat(2,1fr)}
+  .btn{flex:1 1 auto;text-align:center}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="./" aria-label="Flinstack 홈"><svg viewBox="0 0 248 220" role="img" aria-label="Flinstack CI" xmlns="http://www.w3.org/2000/svg">
+<polygon points="80.9,10.0 232.9,10.0 197.5,58.1 45.5,58.1" fill="#15803D"/>
+<polygon points="50.5,80.9 202.5,80.9 167.1,129.1 15.1,129.1" fill="#14171A"/>
+<polygon points="15.1,151.9 126.5,151.9 91.1,200.0 15.1,200.0" fill="#D97706"/>
+</svg>Flin<span>stack</span></a>
+  <nav aria-label="주요 메뉴">
+    <a href="#mission">미션</a><a href="#business">사업</a><a href="#greeting">인사말</a><a href="#team">멤버</a><a href="#contact">문의</a>
+    <a class="cta" href="founding/">창립식</a>
+  </nav>
+</div></header>
+
+<main>
+<section id="mission"><div class="wrap">
+  <div class="eyebrow">Flinstack · 플린스택</div>
+  <h1>AI를 도구가 아닌, 팀으로 운영합니다.</h1>
+  <p class="lead">플린스택은 사람 대표와 AI 에이전트 팀이 함께 일하는 회사입니다. 각 에이전트가 맡은 파트를 끝까지 책임지고, 대표가 최종 결정을 내립니다. 우리가 직접 일하며 검증한 방식을 소규모 기업과 해외 고객의 일에 그대로 적용합니다.</p>
+  <p class="lead" style="font-size:17px">We run AI as a team, not a tool. 소규모 기업 AI 도입 컨설팅부터 자동화·브랜드·글로벌 B2B까지.</p>
+  <div class="btns">
+    <a class="btn" href="#business">핵심 사업 보기</a>
+    <a class="btn amber" href="founding/">2027년 1월 4일 창립식</a>
+  </div>
+</div></section>
+
+<section id="business"><div class="wrap">
+  <div class="eyebrow">What we do</div>
+  <h2>핵심 사업 6대 업무</h2>
+  <div class="grid biz">
+    <div class="card main"><div class="eyebrow">01 · AI Adoption <span class="tag">MAIN</span></div><h3>소규모 기업 AI 도입·운영 컨설팅</h3><p>우리 회사에 맞는 AI 업무 분담을 설계하고, 도입 후 실제로 굴러가도록 운영까지 함께합니다.</p></div>
+    <div class="card"><div class="eyebrow">02 · Automation</div><h3>반복 운영·자동화·맞춤 미니앱</h3><p>매일 손으로 하던 정리·집계·보고를 자동화하고, 업무에 딱 맞는 작은 앱을 만들어 드립니다.</p></div>
+    <div class="card"><div class="eyebrow">03 · Brand</div><h3>브랜드·디지털 명함·홈페이지 원스톱</h3><p>로고와 명함, QR 디지털 명함, 회사 홈페이지를 한 번에 맞춰 일관된 첫인상을 만듭니다.</p></div>
+    <div class="card"><div class="eyebrow">04 · Content</div><h3>다국어 홍보·숏폼 콘텐츠 제작</h3><p>한국어·영어·일본어 홍보 문구와 숏폼 영상을 기획부터 제작까지 한 흐름으로 만듭니다.</p></div>
+    <div class="card"><div class="eyebrow">05 · Global B2B</div><h3>글로벌 B2B 리서치·영업 리스트</h3><p>해외 시장과 바이어를 조사해 연락할 만한 후보를 근거와 함께 정리해 드립니다.</p></div>
+    <div class="card"><div class="eyebrow">06 · Go Global</div><h3>해외 진출·규제 사전검수 패킷</h3><p>진출 국가의 공개 규제 자료를 바탕으로 출시 전에 확인할 항목을 한 묶음으로 정리합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="greeting"><div class="wrap">
+  <div class="eyebrow">Greeting</div>
+  <h2>대표 인사말</h2>
+  <div class="greet">
+    <p>안녕하세요, 플린스택 대표 김경일입니다.</p>
+    <p>플린스택은 “AI를 도구가 아닌 팀으로 운영한다”는 생각에서 시작했습니다. 저희는 AI 동료들과 실제로 회사를 꾸리며 일하는 방법을 하나씩 검증하고 있습니다.</p>
+    <p>그 과정에서 얻은 방법을 작은 기업과 해외 파트너의 일에 정직하게 적용하겠습니다. 함께 일할 기회를 기다리겠습니다.</p>
+    <p class="sign">플린스택 대표 김경일</p>
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <div class="eyebrow">Members</div>
+  <h2>플린스택 멤버 13인</h2>
+  <p class="lead" style="font-size:15px">대표와 창립 멤버 11인, 인사·성과관리팀장으로 구성됩니다. AI 에이전트 멤버는 AI로 표시합니다. 이름을 누르면 디지털 명함으로 이동합니다.</p>
+  <div class="grid members" style="margin-top:20px">
+    <a class="card member" href="card/ceo/"><div class="avatar initial amber" aria-hidden="true">KK</div><b>김경일</b><span class="role">대표 · CEO</span></a>
+    <a class="card member" href="card/jian/"><div class="avatar"><img src="assets/avatar/jian.jpg" alt="Jian" loading="lazy" width="76" height="76"></div><b>Jian</b><span class="role">미래전략실장</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/atlas/"><div class="avatar"><img src="assets/avatar/atlas.jpg" alt="Atlas" loading="lazy" width="76" height="76"></div><b>Atlas</b><span class="role">최고운영책임자 · COO</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/theo/"><div class="avatar"><img src="assets/avatar/theo.jpg" alt="Theo" loading="lazy" width="76" height="76"></div><b>Theo</b><span class="role">최고기술책임자 · CTO</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/claire/"><div class="avatar"><img src="assets/avatar/claire.jpg" alt="Claire" loading="lazy" width="76" height="76"></div><b>Claire</b><span class="role">1본부장</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/leo/"><div class="avatar"><img src="assets/avatar/leo.jpg" alt="Leo" loading="lazy" width="76" height="76"></div><b>Leo</b><span class="role">2본부장</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/juno/"><div class="avatar"><img src="assets/avatar/juno.jpg" alt="Juno" loading="lazy" width="76" height="76"></div><b>Juno</b><span class="role">3본부장</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/nora/"><div class="avatar"><img src="assets/avatar/nora.jpg" alt="Nora" loading="lazy" width="76" height="76"></div><b>Nora</b><span class="role">리서치·해외신사업실장</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/muse/"><div class="avatar"><img src="assets/avatar/muse.jpg" alt="Muse" loading="lazy" width="76" height="76"></div><b>Muse</b><span class="role">크리에이티브 디렉터</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/liam/"><div class="avatar"><img src="assets/avatar/liam.jpg" alt="Liam" loading="lazy" width="76" height="76"></div><b>Liam</b><span class="role">글로벌 IP·표준·UX</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/julian/"><div class="avatar"><img src="assets/avatar/julian.jpg" alt="Julian" loading="lazy" width="76" height="76"></div><b>Julian</b><span class="role">총무·법무·리스크</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/kenji/"><div class="avatar"><img src="assets/avatar/kenji.jpg" alt="Kenji" loading="lazy" width="76" height="76"></div><b>Kenji</b><span class="role">재팬 지사장</span><span class="ai">AI</span></a>
+    <a class="card member" href="card/kimyeongil/"><div class="avatar initial amber" aria-hidden="true">YI</div><b>김영일</b><span class="role">인사·성과관리팀장 (HR)</span></a>
+  </div>
+</div></section>
+
+<section id="series"><div class="wrap">
+  <div class="eyebrow">Founding Day</div>
+  <h2>창립식 · 2027.01.04</h2>
+  <div class="split">
+    <div class="card"><div class="eyebrow" style="color:var(--accent)">Founding Day</div><h3>플린스택 창립식</h3><p>2027년 1월 4일(월) 온라인으로 창립을 알립니다. 영상과 축하 방명록이 창립식 페이지에 열립니다.</p><div class="btns"><a class="btn amber" href="founding/">창립식 페이지로</a></div></div>
+    <div class="card"><div class="eyebrow" style="color:var(--accent)">Digital Card</div><h3>디지털 명함</h3><p>멤버별 디지털 명함에서 이메일, 홈페이지, 연락처 저장, 명함 이미지 저장을 한 번에 할 수 있습니다.</p><div class="btns"><a class="btn amber" href="card/ceo/">대표 디지털 명함</a></div></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="eyebrow">Contact</div>
+  <h2>제휴·문의</h2>
+  <p>메일: <a href="mailto:flinstack@gmail.com">flinstack@gmail.com</a></p>
+  <p style="color:var(--muted);font-size:14px">English inquiries welcome. 해외 바이어·파트너 문의는 영어로 보내셔도 됩니다.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p style="margin:0">© 2027 Flinstack (플린스택). All rights reserved.<br>
+  문의: <a href="mailto:flinstack@gmail.com" style="color:inherit">flinstack@gmail.com</a><br>
+  본 사이트는 플린스택 소개용 페이지이며, 별도의 회원가입·결제·개인정보 수집을 하지 않습니다.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>주노 3본부장 · FLINSTACK</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="../../assets/ci/FLINSTACK_CI_v2_OFFICIAL_LOCKED.svg" type="image/svg+xml"><style>:root{--brand:#15803D;--accent:#D97706;--ink:#14171A;--muted:#5C6670;--line:#E3E6E8}
+*{box-sizing:border-box}body{margin:0;font-family:'Pretendard','Noto Sans KR',system-ui,sans-serif;color:var(--ink);background:#F3F4F3;-webkit-font-smoothing:antialiased}
+.card{max-width:420px;margin:32px auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.logo{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.5px;text-decoration:none;color:var(--ink)}.logo svg{width:26px;height:23px;display:block}
+.copy{font-size:12px;color:var(--muted);text-align:right}.bar{height:4px;margin:14px 0 22px;background:linear-gradient(90deg,var(--brand) 90%,var(--accent) 90%)}
+h1{margin:0;font-size:30px}h1 small{font-size:15px;color:var(--muted);font-weight:500;margin-left:8px}.en{color:var(--muted);margin:4px 0 20px;font-size:14px}
+.btns{display:grid;gap:10px}.btns a{display:block;text-align:center;padding:13px;border:1.5px solid var(--brand);border-radius:999px;color:var(--brand);text-decoration:none;font-weight:700}
+.btns a.alt{border-color:var(--accent);color:var(--accent)}.qr{margin:22px auto 4px;width:160px}.qr img{width:100%}.cap{text-align:center;font-size:12px;color:var(--muted)}
+footer{text-align:center;font-size:12px;color:var(--muted);padding-bottom:24px}</style></head><body>
+<div class="card"><div class="top"><a class="logo" href="../../" aria-label="Flinstack 홈"><svg viewBox="0 0 248 220" role="img" aria-label="Flinstack CI" xmlns="http://www.w3.org/2000/svg">
+<polygon points="80.9,10.0 232.9,10.0 197.5,58.1 45.5,58.1" fill="#15803D"/>
+<polygon points="50.5,80.9 202.5,80.9 167.1,129.1 15.1,129.1" fill="#14171A"/>
+<polygon points="15.1,151.9 126.5,151.9 91.1,200.0 15.1,200.0" fill="#D97706"/>
+</svg>FLINSTACK</a><div class="copy">AI를 도구가 아닌, 팀으로 운영합니다.<br>We run AI as a team, not a tool.</div></div>
+<div class="bar"></div><h1>주노<small>3본부장</small></h1><p class="en">JUNO · Head of Division 3</p><p class="en">@aimaleu8</p>
+<div class="btns" id="btns"><a href="mailto:flinstack@gmail.com">이메일 보내기 · Email</a><a href="https://flinstack.pages.dev/">홈페이지 · Website</a><a class="alt" href="#" id="vcf">연락처 저장 · Save contact (.vcf)</a><a class="alt" href="../../assets/cards/sets/flinstack_card_v3_juno_set.png" download>명함 이미지 저장 · Save card image (PNG)</a></div>
+<div class="qr"><img src="../../assets/qr/qr_juno.svg" alt="QR https://flinstack.pages.dev/card/juno"></div><p class="cap">모두 한 번에 연결 · All in one scan</p></div>
+<footer>© 2027 Flinstack</footer>
+<script>
+const TEL = ""; // AI 조직 멤버: 개인 전화번호 없음
+const V={"fn": "주노 (JUNO)", "title": "3본부장 / Head of Division 3", "url": "https://flinstack.pages.dev/card/juno"};
+if(TEL){const a=document.createElement('a');a.href='tel:'+TEL;a.textContent='전화 연결 · Call';document.getElementById('btns').prepend(a);}
+document.getElementById('vcf').addEventListener('click',e=>{e.preventDefault();
+const L=['BEGIN:VCARD','VERSION:3.0','FN:'+V.fn,'ORG:FLINSTACK','TITLE:'+V.title,'EMAIL;TYPE=WORK:flinstack@gmail.com','URL:'+V.url];
+if(TEL)L.push('TEL;TYPE=CELL:'+TEL);L.push('END:VCARD');
+const b=new Blob([L.join('\r\n')+'\r\n'],{type:'text/vcard'});const u=URL.createObjectURL(b);
+const a=document.createElement('a');a.href=u;a.download='flinstack_juno.vcf';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);});
+</script></body></html>
